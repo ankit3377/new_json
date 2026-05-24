@@ -1,0 +1,4362 @@
+{
+  "agreement_details": {
+    "Xxl3o3QIGtBWhm45npw2": {
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "rejectionRemarks": "again rejected",
+      "type": "draft_agreement",
+      "status": "rejected",
+      "storagePath": "",
+      "fileName": "Screenshot_20260318_235536_Adobe_Scan.jpg",
+      "uploadedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "uploadedAt": "2026-04-07T07:19:41.810Z",
+      "leadName": "lead test",
+      "taskId": "NXn27CJ0YKygL7C1bBBX",
+      "rejectedAt": "2026-04-07T11:57:24.907Z",
+      "stepId": "upload_draft_agreement",
+      "rejectedBy": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "rejectionHistory": [
+        {
+          "rejectedBy": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+          "rejectedAt": "2026-04-07T09:43:36.944Z",
+          "remarks": "test"
+        },
+        {
+          "rejectedAt": "2026-04-07T11:57:23.873Z",
+          "rejectedBy": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+          "remarks": "again rejected"
+        }
+      ],
+      "fileUrl": ""
+    },
+    "pwoA22zdvjsChrBlyXsF": {
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "stepId": "upload_draft_agreement",
+      "storagePath": "",
+      "type": "draft_agreement",
+      "uploadedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "fileName": "Screenshot_20260318_235536_Adobe_Scan.jpg",
+      "fileUrl": "",
+      "taskId": "NXn27CJ0YKygL7C1bBBX",
+      "uploadedAt": "2026-04-07T07:33:17.115Z",
+      "leadName": "lead test"
+    },
+    "uX1wRBV5VWIUdXNxT9FR": {
+      "storagePath": "",
+      "type": "draft_agreement",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "stepId": "upload_draft_agreement",
+      "fileUrl": "",
+      "taskId": "NXn27CJ0YKygL7C1bBBX",
+      "uploadedAt": "2026-04-07T07:13:20.413Z",
+      "leadName": "lead test",
+      "uploadedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "fileName": "Screenshot_20260318_235536_Adobe_Scan.jpg"
+    }
+  },
+  "applications": {
+    "LOnf3JRas8Tn2k9OqaDq": {
+      "coreFields": {
+        "phone": "7854125896",
+        "address": "test",
+        "bankAccount": "",
+        "businessName": "window industry",
+        "ifsc": "",
+        "gst": ""
+      },
+      "submittedAt": "2026-04-03T06:19:34.747Z",
+      "responses": {
+        "x35u5YKnGUZApmtUXVJh": "",
+        "HNICHwPIgDTOrq0gARE5": "No",
+        "BSQ7o6z7mBwDluKF8HqC": "",
+        "ah9d3JtWH8NXc8Y49Ufk": "",
+        "DgA8GsHUgHUjThZBtumV": "10",
+        "Xx1oGHwA94b89sy4qn0h": "",
+        "g6tq4NkHY0606Bz7ksCp": "No",
+        "ekgasDVBFlaIOVzAWlf9": "",
+        "CoeOP1HSVMqWOhVkuhrZ": "",
+        "a1SjG4u08tMeK4Y0zOZX": "",
+        "PnqGBhofSNvrWWS3DBnG": "No",
+        "SqrYuQ2mbZYa5r8RiKFz": "",
+        "bczGHEbJPX8KOY7KuPu3": "",
+        "m9iNCerON4nfuZWIsaTW": "",
+        "8Ne9QB93YDVWwppwLABl": "",
+        "tYZG8WxHfZjtGYPmqHWL": "",
+        "RnIRc9Z0Niw6IFf260B0": "summa",
+        "xv67vpqhULiGrRhCxVHx": "",
+        "tolifTkW94mgTRF78ajx": "",
+        "2WWGmU6v3Ufl5IMM5c60": "Commercial",
+        "33BiolhtR2TAdgUT8Lsm": "",
+        "uLvshNlDq2vBPbm3Jqvq": "",
+        "FoHo3U5agghxuQSSCBu3": "No",
+        "rQ7lL1Tf0IgpcTaxaEYV": "No",
+        "ygD8VzbgfUr5JZJafaSW": "",
+        "UpQQKNGMWTNjxMjGoN7E": "",
+        "iUT8G6YQLogTjKivUE3E": "",
+        "pqWUw4N5ZTSZCKcLcgQg": "",
+        "XnE9D1AIMeCC8EjWdFfZ": "",
+        "5m3hAX5T0xMVAC8fb5cL": "",
+        "7UTv3iQUJQ3FFfd4EOGy": "",
+        "BIkIFxTD37lCZhNmegVb": "",
+        "nFm0gNFXe6o6wGgjWRnM": "",
+        "2xYPD8nXnmuErYFVfArQ": "",
+        "yUNcsi8bOcEaSs3OHC6n": "",
+        "2SsHMynuvFDX8bAf6vvz": "",
+        "ufSU8QSPrGGPVb2nlBCm": "No",
+        "a1VpIeg8VJygJlXhxql2": "",
+        "cYTB3yxJqDf8n1WOM0p4": "",
+        "YWuQh8ZjX7J6717D4MhK": "Contractual Labour",
+        "rYgy1MM1ntnmtlptcToT": "",
+        "QMwkAfwFQratFv4SPF0w": "",
+        "OVNW6BnSGjgx36GDHSuk": "No",
+        "0zfryo5USJhvCyEhuRfW": "",
+        "tqvJSUgSMGl8K0iQrqlE": "",
+        "qZK3cgAY8cBECdoQAoAn": "",
+        "PkNs08v8I0LHAaZRtLId": "None",
+        "4XGZBPcvMkriTikSyLok": "",
+        "a5SVZS8BzsAyQ3QxOzPV": "No",
+        "cRJS7Axe6zARxFlYGQqN": "",
+        "z0quy9DLFhDBv30umcgb": "",
+        "x6GGHNLTTR1suJxDDuvn": "80000",
+        "uPG8yIPuLaS2zFGrnaJz": "",
+        "zPlftj3Mj0ghgAMR9efk": "",
+        "R0GU1k18Sl47cj3Nydav": "",
+        "3WTuZkKevraZBhFwPTPz": ""
+      },
+      "modelOfOperationId": "dealer",
+      "submittedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "createdAt": "2026-04-03T06:19:34.747Z",
+      "status": "submitted",
+      "updatedAt": "2026-04-03T06:19:34.747Z",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk"
+    },
+    "pvtPH5bzEAgcdqu8dYfd": {
+      "coreFields": {
+        "ifsc": "",
+        "gst": "",
+        "bankAccount": "",
+        "businessName": "Window business",
+        "address": "test",
+        "phone": "7894561258"
+      },
+      "submittedAt": "2026-04-02T07:13:26.861Z",
+      "responses": {
+        "3WTuZkKevraZBhFwPTPz": "",
+        "R0GU1k18Sl47cj3Nydav": "",
+        "zPlftj3Mj0ghgAMR9efk": "",
+        "uPG8yIPuLaS2zFGrnaJz": "",
+        "a5SVZS8BzsAyQ3QxOzPV": "No",
+        "x6GGHNLTTR1suJxDDuvn": "4000",
+        "z0quy9DLFhDBv30umcgb": "",
+        "cRJS7Axe6zARxFlYGQqN": "",
+        "tqvJSUgSMGl8K0iQrqlE": "",
+        "4XGZBPcvMkriTikSyLok": "",
+        "qZK3cgAY8cBECdoQAoAn": "",
+        "PkNs08v8I0LHAaZRtLId": "Third Party",
+        "YWuQh8ZjX7J6717D4MhK": "Own Employees",
+        "rYgy1MM1ntnmtlptcToT": "",
+        "0zfryo5USJhvCyEhuRfW": "",
+        "OVNW6BnSGjgx36GDHSuk": "No",
+        "QMwkAfwFQratFv4SPF0w": "nothing",
+        "cYTB3yxJqDf8n1WOM0p4": "",
+        "a1VpIeg8VJygJlXhxql2": "",
+        "2SsHMynuvFDX8bAf6vvz": "",
+        "ufSU8QSPrGGPVb2nlBCm": "No",
+        "2xYPD8nXnmuErYFVfArQ": "",
+        "yUNcsi8bOcEaSs3OHC6n": "",
+        "XnE9D1AIMeCC8EjWdFfZ": "",
+        "pqWUw4N5ZTSZCKcLcgQg": "",
+        "BIkIFxTD37lCZhNmegVb": "",
+        "nFm0gNFXe6o6wGgjWRnM": "",
+        "5m3hAX5T0xMVAC8fb5cL": "",
+        "7UTv3iQUJQ3FFfd4EOGy": "",
+        "ygD8VzbgfUr5JZJafaSW": "",
+        "iUT8G6YQLogTjKivUE3E": "",
+        "UpQQKNGMWTNjxMjGoN7E": "no one",
+        "uLvshNlDq2vBPbm3Jqvq": "",
+        "FoHo3U5agghxuQSSCBu3": "No",
+        "rQ7lL1Tf0IgpcTaxaEYV": "No",
+        "RnIRc9Z0Niw6IFf260B0": "test",
+        "2WWGmU6v3Ufl5IMM5c60": "Industrial",
+        "33BiolhtR2TAdgUT8Lsm": "70",
+        "xv67vpqhULiGrRhCxVHx": "",
+        "tolifTkW94mgTRF78ajx": "",
+        "m9iNCerON4nfuZWIsaTW": "",
+        "bczGHEbJPX8KOY7KuPu3": "7",
+        "SqrYuQ2mbZYa5r8RiKFz": "",
+        "PnqGBhofSNvrWWS3DBnG": "No",
+        "tYZG8WxHfZjtGYPmqHWL": "",
+        "8Ne9QB93YDVWwppwLABl": "",
+        "a1SjG4u08tMeK4Y0zOZX": "",
+        "CoeOP1HSVMqWOhVkuhrZ": "",
+        "g6tq4NkHY0606Bz7ksCp": "No",
+        "ekgasDVBFlaIOVzAWlf9": "",
+        "DgA8GsHUgHUjThZBtumV": "70",
+        "Xx1oGHwA94b89sy4qn0h": "",
+        "x35u5YKnGUZApmtUXVJh": "0",
+        "HNICHwPIgDTOrq0gARE5": "No",
+        "BSQ7o6z7mBwDluKF8HqC": "",
+        "ah9d3JtWH8NXc8Y49Ufk": ""
+      },
+      "modelOfOperationId": "dealer",
+      "submittedByUid": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2",
+      "createdAt": "2026-04-02T07:13:26.861Z",
+      "status": "submitted",
+      "updatedAt": "2026-04-02T07:13:26.861Z",
+      "leadId": "BzhiguzB3Reeun8ZmRxb"
+    }
+  },
+  "leads": {
+    "2JR8Xfqd4FYWvPNgutKk": {
+      "phone": "7412589632",
+      "stage": "onboarding_initiated",
+      "remarks": "",
+      "windowIndustryExperience": "yes",
+      "segmentOfOperation": "eternia_retail",
+      "leadOwner": "Sindu jb",
+      "currentShowroomSpace": "1000",
+      "state": "tn",
+      "sourceOfReferral": "sales_team",
+      "draftAgreementUploadedAt": "2026-04-06T12:25:46.701Z",
+      "draftAgreementUploadedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "otherBusinessProductSegment": "module_kitchen",
+      "city": "salem",
+      "modelOfOperation": "dealer",
+      "createdAt": "2026-04-03T10:38:04.389",
+      "draftAgreementFileName": "Screenshot_20260318_235536_Adobe_Scan.jpg",
+      "name": "test",
+      "firmName": "lead test",
+      "category": "next_10",
+      "zone": "south",
+      "leadOwnerEmail": "sindu.j-c@adityabirla.com",
+      "draftAgreementUrl": "",
+      "pincode": "875698",
+      "windowIndustryBrand": "none",
+      "otherBusinessBrandsProducts": "test",
+      "email": "test@test.com",
+      "natureOfBusiness": "none"
+    },
+    "BzhiguzB3Reeun8ZmRxb": {
+      "stage": "approved",
+      "remarks": "",
+      "windowIndustryExperience": "yes",
+      "segmentOfOperation": "eternia_retail",
+      "leadOwner": "Sindu jb",
+      "name": "test",
+      "phone": "8794561230",
+      "city": "salem",
+      "modelOfOperation": "dealer",
+      "createdAt": "2026-03-31T17:58:44.408",
+      "leadOwnerEmail": "sindu.j-c@adityabirla.com",
+      "pincode": "636008",
+      "state": "tn",
+      "windowIndustryBrand": "test",
+      "otherBusinessBrandsProducts": "test",
+      "email": "sindujb@gmail.com",
+      "sourceOfReferral": "sales_team",
+      "otherBusinessProductSegment": "door_and_windows",
+      "natureOfBusiness": "manufacturing",
+      "firmName": "sindu test",
+      "currentShowroomSpace": "",
+      "category": "next_10",
+      "zone": "south"
+    }
+  },
+  "masterdata": {
+    "application_questions": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "0zfryo5USJhvCyEhuRfW": {
+            "type": "number",
+            "conditionalValue": "Both",
+            "options": [],
+            "conditionalOn": "Are the work force contractual labour or your own employees?",
+            "isActive": true,
+            "order": 46,
+            "section": "Team & Infrastructure",
+            "label": "No. of own employees (mixed)",
+            "required": false,
+            "modelOfOperations": []
+          },
+          "2SsHMynuvFDX8bAf6vvz": {
+            "label": "List of the fabricators you have done business with in the past",
+            "order": 29,
+            "type": "textarea",
+            "section": "Relationships",
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": false,
+            "options": []
+          },
+          "2WWGmU6v3Ufl5IMM5c60": {
+            "section": "Business Focus",
+            "type": "select",
+            "order": 20,
+            "label": "Which is your current focus segment",
+            "options": [
+              "Residential",
+              "Commercial",
+              "Industrial",
+              "Institutional",
+              "Mixed"
+            ],
+            "required": true,
+            "isActive": true,
+            "modelOfOperations": []
+          },
+          "2xYPD8nXnmuErYFVfArQ": {
+            "type": "number",
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Do you have a manufacturing/fabrication facility?",
+            "isActive": true,
+            "order": 35,
+            "section": "Team & Infrastructure",
+            "label": "What size?- Sq. ft (Factory)",
+            "required": false,
+            "modelOfOperations": []
+          },
+          "33BiolhtR2TAdgUT8Lsm": {
+            "type": "textarea",
+            "isActive": true,
+            "conditionalOn": "Do you have any add-on facility (Glass processing, powder coating etc.)",
+            "options": [],
+            "conditionalValue": "Third Party",
+            "label": "Third party add-on facility details",
+            "section": "Team & Infrastructure",
+            "order": 48,
+            "modelOfOperations": [],
+            "required": false
+          },
+          "3WTuZkKevraZBhFwPTPz": {
+            "options": [],
+            "conditionalValue": "Yes",
+            "isActive": true,
+            "conditionalOn": "Experience in building material industry",
+            "type": "text",
+            "required": false,
+            "modelOfOperations": [],
+            "section": "Building Material Industry Experience",
+            "order": 12,
+            "label": "Nature of work"
+          },
+          "4XGZBPcvMkriTikSyLok": {
+            "label": "Brands associated with",
+            "section": "Window Industry Experience",
+            "order": 7,
+            "modelOfOperations": [],
+            "required": false,
+            "type": "text",
+            "isActive": true,
+            "conditionalOn": "Do you have experience in the window industry?",
+            "options": [],
+            "conditionalValue": "Yes"
+          },
+          "5m3hAX5T0xMVAC8fb5cL": {
+            "modelOfOperations": [],
+            "required": false,
+            "label": "What size?- Sq. ft (Showroom)",
+            "order": 32,
+            "section": "Team & Infrastructure",
+            "conditionalOn": "Do you have a showroom?",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": [],
+            "type": "number"
+          },
+          "7UTv3iQUJQ3FFfd4EOGy": {
+            "label": "What % of your business is from large projects?",
+            "order": 22,
+            "type": "number",
+            "section": "Business Focus",
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": false,
+            "options": []
+          },
+          "8Ne9QB93YDVWwppwLABl": {
+            "order": 21,
+            "section": "Business Focus",
+            "type": "textarea",
+            "label": "List of the past customers you have worked with - Retail or Projects",
+            "required": false,
+            "options": [],
+            "modelOfOperations": [],
+            "isActive": true
+          },
+          "BIkIFxTD37lCZhNmegVb": {
+            "type": "textarea",
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Do you have a manufacturing/fabrication facility?",
+            "isActive": true,
+            "order": 38,
+            "section": "Team & Infrastructure",
+            "label": "What machinery do you have",
+            "required": false,
+            "modelOfOperations": []
+          },
+          "BSQ7o6z7mBwDluKF8HqC": {
+            "isActive": true,
+            "conditionalOn": "Do you have a warehouse space?",
+            "options": [],
+            "conditionalValue": "Yes",
+            "type": "number",
+            "modelOfOperations": [],
+            "required": false,
+            "label": "What size?- Sq. ft (Warehouse)",
+            "section": "Team & Infrastructure",
+            "order": 40
+          },
+          "CoeOP1HSVMqWOhVkuhrZ": {
+            "required": false,
+            "options": [],
+            "modelOfOperations": [],
+            "isActive": true,
+            "order": 24,
+            "type": "number",
+            "section": "Relationships",
+            "label": "No. of Architects you do regular business with"
+          },
+          "DgA8GsHUgHUjThZBtumV": {
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [],
+            "required": true,
+            "label": "No. of employees in sales & service (excluding promoters)",
+            "type": "number",
+            "section": "Team & Infrastructure",
+            "order": 30
+          },
+          "FoHo3U5agghxuQSSCBu3": {
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true,
+            "label": "Experience in building material industry",
+            "section": "Building Material Industry Experience",
+            "type": "select",
+            "order": 8
+          },
+          "HNICHwPIgDTOrq0gARE5": {
+            "label": "Do you have a manufacturing/fabrication facility?",
+            "order": 34,
+            "section": "Team & Infrastructure",
+            "type": "select",
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": true,
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          "OVNW6BnSGjgx36GDHSuk": {
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true,
+            "label": "Do you have a showroom?",
+            "type": "select",
+            "section": "Team & Infrastructure",
+            "order": 31
+          },
+          "PkNs08v8I0LHAaZRtLId": {
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": false,
+            "options": [
+              "Own",
+              "Third Party",
+              "None"
+            ],
+            "label": "Do you have any add-on facility (Glass processing, powder coating etc.)",
+            "order": 47,
+            "section": "Team & Infrastructure",
+            "type": "select"
+          },
+          "PnqGBhofSNvrWWS3DBnG": {
+            "label": "Do you have a warehouse space?",
+            "order": 39,
+            "section": "Team & Infrastructure",
+            "type": "select",
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": true,
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          "QMwkAfwFQratFv4SPF0w": {
+            "options": [],
+            "required": false,
+            "isActive": true,
+            "modelOfOperations": [],
+            "type": "number",
+            "section": "Eternia Interest",
+            "order": 55,
+            "label": "What investment do you have available for Eternia?"
+          },
+          "R0GU1k18Sl47cj3Nydav": {
+            "type": "number",
+            "isActive": true,
+            "conditionalOn": "Do you have experience in the window industry?",
+            "options": [],
+            "conditionalValue": "Yes",
+            "label": "Average price operating at - Rs. / sq.ft.",
+            "section": "Window Industry Experience",
+            "order": 6,
+            "modelOfOperations": [],
+            "required": false
+          },
+          "RnIRc9Z0Niw6IFf260B0": {
+            "section": "Eternia Interest",
+            "type": "textarea",
+            "order": 54,
+            "label": "Why are you interested in Eternia?",
+            "options": [],
+            "required": true,
+            "isActive": true,
+            "modelOfOperations": []
+          },
+          "S7SAGNZpxklsxaGcPZeX": {
+            "isActive": true,
+            "conditionalOn": "Do you have a manufacturing/fabrication facility?",
+            "options": [
+              "Owned",
+              "Rented"
+            ],
+            "conditionalValue": "Yes",
+            "type": "select",
+            "modelOfOperations": [],
+            "required": false,
+            "label": "Is factory owned or rented?",
+            "section": "Team & Infrastructure",
+            "order": 36
+          },
+          "SqrYuQ2mbZYa5r8RiKFz": {
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [],
+            "required": false,
+            "label": "Other details if any",
+            "type": "textarea",
+            "section": "Eternia Interest",
+            "order": 58
+          },
+          "UpQQKNGMWTNjxMjGoN7E": {
+            "type": "text",
+            "section": "Eternia Interest",
+            "order": 57,
+            "label": "Who will manage Eternia?",
+            "options": [],
+            "required": false,
+            "isActive": true,
+            "modelOfOperations": []
+          },
+          "XnE9D1AIMeCC8EjWdFfZ": {
+            "label": "Brands associated with",
+            "order": 17,
+            "section": "Other Industry Experience",
+            "modelOfOperations": [],
+            "required": false,
+            "type": "text",
+            "conditionalOn": "Experience in any other industry",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": []
+          },
+          "Xx1oGHwA94b89sy4qn0h": {
+            "type": "number",
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Experience in building material industry",
+            "isActive": true,
+            "order": 9,
+            "section": "Building Material Industry Experience",
+            "label": "No. of years in the industry",
+            "required": false,
+            "modelOfOperations": []
+          },
+          "YWuQh8ZjX7J6717D4MhK": {
+            "order": 42,
+            "type": "select",
+            "section": "Team & Infrastructure",
+            "label": "Are the work force contractual labour or your own employees?",
+            "required": true,
+            "options": [
+              "Contractual Labour",
+              "Own Employees",
+              "Both"
+            ],
+            "modelOfOperations": [],
+            "isActive": true
+          },
+          "a1SjG4u08tMeK4Y0zOZX": {
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [],
+            "required": false,
+            "label": "No. of Builders you do regular business with",
+            "type": "number",
+            "section": "Relationships",
+            "order": 26
+          },
+          "a1VpIeg8VJygJlXhxql2": {
+            "modelOfOperations": [],
+            "required": false,
+            "label": "How many people are working in the factory?",
+            "order": 37,
+            "section": "Team & Infrastructure",
+            "conditionalOn": "Do you have a manufacturing/fabrication facility?",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": [],
+            "type": "number"
+          },
+          "a5SVZS8BzsAyQ3QxOzPV": {
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": true,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "label": "Experience in any other industry",
+            "order": 14,
+            "section": "Other Industry Experience",
+            "type": "select"
+          },
+          "ah9d3JtWH8NXc8Y49Ufk": {
+            "label": "Showroom address",
+            "order": 33,
+            "section": "Team & Infrastructure",
+            "modelOfOperations": [],
+            "required": false,
+            "type": "text",
+            "conditionalOn": "Do you have a showroom?",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": []
+          },
+          "bczGHEbJPX8KOY7KuPu3": {
+            "order": 44,
+            "section": "Team & Infrastructure",
+            "label": "No. of own employees",
+            "required": false,
+            "modelOfOperations": [],
+            "type": "number",
+            "conditionalValue": "Own Employees",
+            "options": [],
+            "conditionalOn": "Are the work force contractual labour or your own employees?",
+            "isActive": true
+          },
+          "cRJS7Axe6zARxFlYGQqN": {
+            "required": false,
+            "modelOfOperations": [],
+            "order": 18,
+            "section": "Other Industry Experience",
+            "label": "Nature of work",
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Experience in any other industry",
+            "isActive": true,
+            "type": "text"
+          },
+          "cYTB3yxJqDf8n1WOM0p4": {
+            "isActive": true,
+            "conditionalOn": "Experience in any other industry",
+            "options": [],
+            "conditionalValue": "Yes",
+            "type": "number",
+            "modelOfOperations": [],
+            "required": false,
+            "label": "Annual Turnover- Rs. Cr",
+            "section": "Other Industry Experience",
+            "order": 19
+          },
+          "ekgasDVBFlaIOVzAWlf9": {
+            "type": "number",
+            "conditionalOn": "Are the work force contractual labour or your own employees?",
+            "isActive": true,
+            "conditionalValue": "Both",
+            "options": [],
+            "label": "No. of contractual labourers (mixed)",
+            "order": 45,
+            "section": "Team & Infrastructure",
+            "modelOfOperations": [],
+            "required": false
+          },
+          "g6tq4NkHY0606Bz7ksCp": {
+            "required": true,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "modelOfOperations": [],
+            "isActive": true,
+            "order": 1,
+            "section": "Window Industry Experience",
+            "type": "select",
+            "label": "Do you have experience in the window industry?"
+          },
+          "gGXdDTOuomOTNieCIM6i": {
+            "type": "select",
+            "options": [
+              "Owned",
+              "Rented"
+            ],
+            "conditionalValue": "Yes",
+            "isActive": true,
+            "conditionalOn": "Do you have a warehouse space?",
+            "section": "Team & Infrastructure",
+            "order": 41,
+            "label": "Is warehouse owned or rented?",
+            "required": false,
+            "modelOfOperations": []
+          },
+          "iUT8G6YQLogTjKivUE3E": {
+            "options": [],
+            "conditionalValue": "Yes",
+            "isActive": true,
+            "conditionalOn": "Do you have experience in the window industry?",
+            "type": "number",
+            "required": false,
+            "modelOfOperations": [],
+            "section": "Window Industry Experience",
+            "order": 2,
+            "label": "No. of years in the industry"
+          },
+          "m9iNCerON4nfuZWIsaTW": {
+            "conditionalOn": "Are the work force contractual labour or your own employees?",
+            "isActive": true,
+            "conditionalValue": "Contractual Labour",
+            "options": [],
+            "type": "number",
+            "modelOfOperations": [],
+            "required": false,
+            "label": "No. of contractual labourers",
+            "order": 43,
+            "section": "Team & Infrastructure"
+          },
+          "nFm0gNFXe6o6wGgjWRnM": {
+            "modelOfOperations": [],
+            "required": false,
+            "label": "Current relationship with Hindalco or any other ABG company",
+            "section": "ABG Relationship",
+            "order": 53,
+            "isActive": true,
+            "conditionalOn": "Any current relationship with Hindalco or any other ABG company, if any",
+            "options": [],
+            "conditionalValue": "Yes",
+            "type": "textarea"
+          },
+          "pqWUw4N5ZTSZCKcLcgQg": {
+            "options": [],
+            "conditionalValue": "Yes",
+            "isActive": true,
+            "conditionalOn": "Experience in any other industry",
+            "type": "number",
+            "required": false,
+            "modelOfOperations": [],
+            "section": "Other Industry Experience",
+            "order": 15,
+            "label": "No. of years in the industry"
+          },
+          "qZK3cgAY8cBECdoQAoAn": {
+            "label": "Annual Turnover- Rs. Cr",
+            "order": 5,
+            "section": "Window Industry Experience",
+            "modelOfOperations": [],
+            "required": false,
+            "type": "number",
+            "conditionalOn": "Do you have experience in the window industry?",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": []
+          },
+          "rQ7lL1Tf0IgpcTaxaEYV": {
+            "label": "Any current relationship with Hindalco or any other ABG company, if any",
+            "section": "ABG Relationship",
+            "type": "select",
+            "order": 52,
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true
+          },
+          "rYgy1MM1ntnmtlptcToT": {
+            "modelOfOperations": [],
+            "isActive": true,
+            "required": false,
+            "options": [],
+            "label": "What % of your business is from architect relationships?",
+            "order": 23,
+            "type": "number",
+            "section": "Business Focus"
+          },
+          "tYZG8WxHfZjtGYPmqHWL": {
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Experience in building material industry",
+            "isActive": true,
+            "type": "number",
+            "required": false,
+            "modelOfOperations": [],
+            "order": 13,
+            "section": "Building Material Industry Experience",
+            "label": "Annual Turnover- Rs. Cr"
+          },
+          "tolifTkW94mgTRF78ajx": {
+            "conditionalOn": "Experience in building material industry",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": [],
+            "type": "text",
+            "modelOfOperations": [],
+            "required": false,
+            "label": "Brands associated with",
+            "order": 11,
+            "section": "Building Material Industry Experience"
+          },
+          "tqvJSUgSMGl8K0iQrqlE": {
+            "order": 25,
+            "type": "textarea",
+            "section": "Relationships",
+            "label": "List of the architects you have done business with in the past",
+            "required": false,
+            "options": [],
+            "modelOfOperations": [],
+            "isActive": true
+          },
+          "uLvshNlDq2vBPbm3Jqvq": {
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Do you have banker facilities?",
+            "isActive": true,
+            "type": "number",
+            "required": false,
+            "modelOfOperations": [],
+            "order": 51,
+            "section": "Financial Details",
+            "label": "Banker facilities amount - Rs. Cr"
+          },
+          "uPG8yIPuLaS2zFGrnaJz": {
+            "conditionalOn": "Do you have experience in the window industry?",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": [],
+            "type": "text",
+            "modelOfOperations": [],
+            "required": false,
+            "label": "Nature of work",
+            "order": 4,
+            "section": "Window Industry Experience"
+          },
+          "ufSU8QSPrGGPVb2nlBCm": {
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "required": true,
+            "isActive": true,
+            "modelOfOperations": [],
+            "type": "select",
+            "section": "Financial Details",
+            "order": 50,
+            "label": "Do you have banker facilities?"
+          },
+          "x35u5YKnGUZApmtUXVJh": {
+            "options": [],
+            "required": false,
+            "isActive": true,
+            "modelOfOperations": [],
+            "type": "number",
+            "section": "Eternia Interest",
+            "order": 56,
+            "label": "What showroom space you have/ will have for Eternia?"
+          },
+          "x6GGHNLTTR1suJxDDuvn": {
+            "label": "What is the total capital deployed in your current business - own capital? - Rs. Cr",
+            "type": "number",
+            "section": "Financial Details",
+            "order": 49,
+            "isActive": true,
+            "modelOfOperations": [],
+            "options": [],
+            "required": true
+          },
+          "xv67vpqhULiGrRhCxVHx": {
+            "order": 16,
+            "section": "Other Industry Experience",
+            "label": "Product segments",
+            "required": false,
+            "modelOfOperations": [],
+            "type": "text",
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Experience in any other industry",
+            "isActive": true
+          },
+          "yUNcsi8bOcEaSs3OHC6n": {
+            "label": "Product segments",
+            "order": 10,
+            "section": "Building Material Industry Experience",
+            "modelOfOperations": [],
+            "required": false,
+            "type": "text",
+            "conditionalOn": "Experience in building material industry",
+            "isActive": true,
+            "conditionalValue": "Yes",
+            "options": []
+          },
+          "ygD8VzbgfUr5JZJafaSW": {
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Do you have experience in the window industry?",
+            "isActive": true,
+            "type": "text",
+            "required": false,
+            "modelOfOperations": [],
+            "order": 3,
+            "section": "Window Industry Experience",
+            "label": "Materials associated with (uPVC, Alu, Wood)"
+          },
+          "z0quy9DLFhDBv30umcgb": {
+            "options": [],
+            "required": false,
+            "isActive": true,
+            "modelOfOperations": [],
+            "type": "textarea",
+            "section": "Relationships",
+            "order": 27,
+            "label": "List of the builders you have done business with in the past"
+          },
+          "zPlftj3Mj0ghgAMR9efk": {
+            "options": [],
+            "required": false,
+            "isActive": true,
+            "modelOfOperations": [],
+            "section": "Relationships",
+            "type": "number",
+            "order": 28,
+            "label": "No. of fabricators you do regular business with"
+          }
+        }
+      }
+    },
+    "category": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "beyond": {
+            "label": "Beyond",
+            "isActive": true,
+            "order": 4
+          },
+          "further_10": {
+            "isActive": true,
+            "label": "Further 10",
+            "order": 3
+          },
+          "next_10": {
+            "label": "Next 10",
+            "isActive": true,
+            "order": 2
+          },
+          "top_8": {
+            "order": 1,
+            "isActive": true,
+            "label": "Top 8"
+          }
+        }
+      }
+    },
+    "dealer_stage": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "agreement_signed": {
+            "label": "Agreement Signed",
+            "order": 6,
+            "partnerType": "dealer",
+            "isReworkStage": false,
+            "isActive": true,
+            "showOnDashboard": true
+          },
+          "approved": {
+            "showOnDashboard": true,
+            "isActive": true,
+            "isReworkStage": false,
+            "partnerType": "dealer",
+            "label": "Approved",
+            "order": 4
+          },
+          "dropped": {
+            "label": "Dropped",
+            "order": 19,
+            "partnerType": "dealer",
+            "showOnDashboard": true,
+            "isActive": true,
+            "isReworkStage": false
+          },
+          "enquiry": {
+            "label": "Enquiry",
+            "order": 1,
+            "partnerType": "dealer",
+            "isReworkStage": false,
+            "isActive": true,
+            "showOnDashboard": true
+          },
+          "layout_approved": {
+            "label": "Layout Approved",
+            "order": 8,
+            "partnerType": "dealer",
+            "showOnDashboard": true,
+            "isActive": true,
+            "isReworkStage": false
+          },
+          "layout_in_progress": {
+            "partnerType": "dealer",
+            "showOnDashboard": true,
+            "isReworkStage": false,
+            "isActive": true,
+            "label": "Layout in Progress",
+            "order": 7
+          },
+          "onboarding_completed": {
+            "partnerType": "dealer",
+            "showOnDashboard": true,
+            "isActive": true,
+            "isReworkStage": false,
+            "label": "Onboarding Completed",
+            "order": 18
+          },
+          "onboarding_initiated": {
+            "label": "Onboarding Initiated",
+            "order": 5,
+            "partnerType": "dealer",
+            "isActive": true,
+            "isReworkStage": false,
+            "showOnDashboard": true
+          },
+          "review_requirement": {
+            "isReworkStage": false,
+            "isActive": true,
+            "showOnDashboard": true,
+            "partnerType": "dealer",
+            "label": "Review and Requirement Gathering",
+            "order": 2
+          },
+          "rework_at_site": {
+            "label": "Rework at Site",
+            "order": 15,
+            "isActive": true,
+            "isReworkStage": true,
+            "showOnDashboard": false,
+            "partnerType": "dealer"
+          },
+          "rework_in_plant": {
+            "isReworkStage": true,
+            "isActive": true,
+            "showOnDashboard": false,
+            "partnerType": "dealer",
+            "label": "Rework in Plant",
+            "order": 14
+          },
+          "shortlisted": {
+            "label": "Shortlisted",
+            "order": 3,
+            "partnerType": "dealer",
+            "showOnDashboard": true,
+            "isReworkStage": false,
+            "isActive": true
+          },
+          "showroom_launched": {
+            "label": "Showroom Launched",
+            "order": 17,
+            "showOnDashboard": true,
+            "isReworkStage": false,
+            "isActive": true,
+            "partnerType": "dealer"
+          },
+          "showroom_ready_to_launch": {
+            "partnerType": "dealer",
+            "showOnDashboard": true,
+            "isActive": true,
+            "isReworkStage": false,
+            "label": "Showroom Ready to Launch",
+            "order": 16
+          },
+          "survey_approved": {
+            "showOnDashboard": true,
+            "isActive": true,
+            "isReworkStage": false,
+            "partnerType": "dealer",
+            "label": "Survey Approved",
+            "order": 9
+          },
+          "window_dispatched": {
+            "label": "Window Dispatched",
+            "order": 11,
+            "partnerType": "dealer",
+            "isActive": true,
+            "isReworkStage": false,
+            "showOnDashboard": true
+          },
+          "window_in_production": {
+            "partnerType": "dealer",
+            "isActive": true,
+            "isReworkStage": false,
+            "showOnDashboard": true,
+            "label": "Window in Production",
+            "order": 10
+          },
+          "window_installed": {
+            "partnerType": "dealer",
+            "isReworkStage": false,
+            "isActive": true,
+            "showOnDashboard": true,
+            "label": "Window Installed",
+            "order": 12
+          },
+          "window_qc_approved": {
+            "isActive": true,
+            "isReworkStage": false,
+            "showOnDashboard": true,
+            "partnerType": "dealer",
+            "label": "Window QC Approved",
+            "order": 13
+          }
+        }
+      }
+    },
+    "hindalco_bank_account": {
+      "_fields": {
+        "test": ""
+      },
+      "_subcollections": {
+        "items": {
+          "KV8vod0NRrKYdqwhg6cg": {
+            "payment_to": "Hindalco Industries Limited",
+            "city": "Mumbai(MH)",
+            "ifsc_code": "IBKL0000004",
+            "branch": "Nariman Point",
+            "zone": "west",
+            "bank_name": "IDBI BANK LIMITED",
+            "account_number": "004655100000392"
+          },
+          "NdWwcaXQt8SykBGb5npJ": {
+            "account_number": "012103000002349",
+            "zone": "east",
+            "bank_name": "IDBI BANK LIMITED",
+            "ifsc_code": "IBKL0000135",
+            "payment_to": "Hindalco Industries Limited",
+            "city": "Kolkata (WB)",
+            "branch": "IDBI House"
+          },
+          "UYFoOzWrNYO4eTWtnj6Y": {
+            "account_number": "035103000000125",
+            "zone": "south",
+            "bank_name": "IDBI BANK LIMITED",
+            "ifsc_code": "IBKL0000035",
+            "city": "RENUKOOT (U.P.)",
+            "payment_to": "Hindalco Industries Limited",
+            "branch": "BIRLA MARKET"
+          },
+          "rNoa1YUwpjWdf3xnh4uH": {
+            "ifsc_code": "IBKL0000127",
+            "city": "New Delhi",
+            "payment_to": "Hindalco Industries Limited",
+            "branch": "Jhandewala Ext",
+            "zone": "north",
+            "bank_name": "IDBI BANK LIMITED",
+            "account_number": "0142013022000"
+          }
+        }
+      }
+    },
+    "model_of_operation": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "dealer": {
+            "order": 3,
+            "isActive": true,
+            "label": "Dealer"
+          },
+          "distributor": {
+            "label": "Distributor",
+            "isActive": true,
+            "order": 2
+          },
+          "fabricator": {
+            "order": 1,
+            "label": "Fabricator",
+            "isActive": true
+          }
+        }
+      }
+    },
+    "nature_of_business": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "manufacturing": {
+            "label": "Manufacturing",
+            "order": 3,
+            "isActive": true
+          },
+          "none": {
+            "label": "None",
+            "order": 4,
+            "isActive": true
+          },
+          "service": {
+            "label": "Service",
+            "order": 2,
+            "isActive": true
+          },
+          "trading": {
+            "label": "Trading",
+            "order": 1,
+            "isActive": true
+          }
+        }
+      }
+    },
+    "onboarding_questions": {
+      "_fields": {
+        "seededV1": true
+      },
+      "_subcollections": {
+        "items": {
+          "0RQlhof4PJjnnnrvyiyK": {
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [
+              "Partnership Firm",
+              "Sole Proprietorship",
+              "Pvt Ltd",
+              "LLP"
+            ],
+            "conditionalValue": null,
+            "type": "select",
+            "required": false,
+            "label": "Type of Entity",
+            "section": "Background Details",
+            "order": 40
+          },
+          "2KuZqmoIssuUGERbRmLO": {
+            "required": true,
+            "label": "GST Registration No (in capitals only)",
+            "section": "Bill to Address",
+            "order": 4,
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "text"
+          },
+          "2LCEcRrHVtwvxwAJCNIK": {
+            "type": "textarea",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "label": "Billing Address",
+            "section": "Bill to Address",
+            "order": 2,
+            "required": true
+          },
+          "2b908Fp0YvnHHI15xdfT": {
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "type": "boolean",
+            "required": false,
+            "label": "Same as Billing Address",
+            "order": 10,
+            "section": "Ship to Address"
+          },
+          "5ohZv7HSnFXjwDVo6K4s": {
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "order": 22,
+            "section": "Contact Details",
+            "label": "Telephone No",
+            "required": false
+          },
+          "76eX3hLvUmDlTephXIYz": {
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "type": "file",
+            "required": false,
+            "order": 60,
+            "section": "Showroom Details",
+            "label": "Showroom Space Image"
+          },
+          "A6iJs2Ikpy8enpxsrQz9": {
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "type": "text",
+            "required": false,
+            "section": "Contact Details",
+            "order": 21,
+            "label": "Designation"
+          },
+          "ASR5XJY1TZvFNLk2yK0W": {
+            "label": "Digital Signed Agreement URL",
+            "order": 54,
+            "section": "Attachments",
+            "required": false,
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": []
+          },
+          "BhLv2mmTT6hELmgndxcG": {
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "order": 1,
+            "section": "Bill to Address",
+            "label": "Full Name (as per PAN card)",
+            "required": true
+          },
+          "BlBBH5nMGezQUViV6A58": {
+            "type": "list",
+            "listFields": [
+              {
+                "type": "text",
+                "required": false,
+                "label": "Partner First Name"
+              },
+              {
+                "required": false,
+                "type": "text",
+                "label": "Partner Last Name"
+              },
+              {
+                "type": "text",
+                "required": false,
+                "label": "Mobile No"
+              },
+              {
+                "label": "Role",
+                "type": "text",
+                "required": false
+              }
+            ],
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "Partners",
+            "order": 30,
+            "section": "Partners",
+            "required": false
+          },
+          "CoNwQVTDOTKdlVHKxnVs": {
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "listFields": [
+              {
+                "type": "text",
+                "required": true,
+                "label": "First Name"
+              },
+              {
+                "required": true,
+                "type": "text",
+                "label": "Last Name"
+              },
+              {
+                "label": "Phone",
+                "type": "text",
+                "required": true
+              }
+            ],
+            "conditionalOn": null,
+            "type": "list",
+            "required": false,
+            "section": "Background Details",
+            "order": 42,
+            "label": "DSE Details"
+          },
+          "MKSw34rbnxA4i2wl8cgT": {
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "PAN No (in capitals only)",
+            "order": 3,
+            "section": "Bill to Address",
+            "required": true
+          },
+          "UA532l5VRCrdaMAhKGoq": {
+            "type": "number",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "section": "Background Details",
+            "order": 41,
+            "label": "Number of Sales and Service persons available for Eternia (DSE Count)",
+            "required": false
+          },
+          "YdX5BadADGTPS0nbw2rC": {
+            "required": false,
+            "label": "Bill To and Ship To Address Documents (letterhead, business card, etc.)",
+            "order": 50,
+            "section": "Attachments",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "type": "file"
+          },
+          "bdXq7W4nnPyJyZtyIKtq": {
+            "label": "Fax No",
+            "section": "Contact Details",
+            "order": 25,
+            "required": false,
+            "type": "text",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null
+          },
+          "c6svFDP6aPqffyobCSL2": {
+            "type": "file",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "order": 51,
+            "section": "Attachments",
+            "label": "Copy of Registration Certificate for Companies",
+            "required": false
+          },
+          "cEzIAc39ihDfM9ZddfiD": {
+            "required": true,
+            "label": "Shipping Address",
+            "order": 12,
+            "section": "Ship to Address",
+            "conditionalOn": "Same as Billing Address",
+            "isActive": true,
+            "conditionalValue": "false",
+            "options": [],
+            "type": "textarea"
+          },
+          "cTye3SE1BDzoqA8NajNG": {
+            "order": 20,
+            "section": "Contact Details",
+            "label": "Contact Name",
+            "required": true,
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true
+          },
+          "fct5WvoNgmAaeOl4G996": {
+            "label": "Ship to PAN No",
+            "order": 14,
+            "section": "Ship to Address",
+            "required": true,
+            "type": "text",
+            "conditionalOn": "Same as Billing Address",
+            "isActive": true,
+            "conditionalValue": "false",
+            "options": []
+          },
+          "ht091SzeZianOW0BdRGu": {
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "file",
+            "required": false,
+            "label": "Copy of PAN Card",
+            "section": "Attachments",
+            "order": 53
+          },
+          "kXgD1lHqoCD7QnstwsM7": {
+            "section": "Contact Details",
+            "order": 23,
+            "label": "Mobile No",
+            "required": true,
+            "type": "text",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null
+          },
+          "merVZu593OnHpxVHWr6O": {
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "Email",
+            "order": 24,
+            "section": "Contact Details",
+            "required": true
+          },
+          "ndddMXbz4cOYPX1Sb5mC": {
+            "label": "Copy of GST Registration Certificate",
+            "section": "Attachments",
+            "order": 52,
+            "required": false,
+            "type": "file",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null
+          },
+          "qs1OOMu5iKXAAp6hpxup": {
+            "type": "text",
+            "isActive": true,
+            "conditionalOn": "Same as Billing Address",
+            "options": [],
+            "conditionalValue": "false",
+            "label": "Ship to GST Registration No",
+            "section": "Ship to Address",
+            "order": 13,
+            "required": true
+          },
+          "r4kN9pwYyDLftYsZinRB": {
+            "type": "text",
+            "conditionalOn": "Same as Billing Address",
+            "isActive": true,
+            "conditionalValue": "false",
+            "options": [],
+            "label": "Ship to Full Name",
+            "order": 11,
+            "section": "Ship to Address",
+            "required": true
+          }
+        }
+      }
+    },
+    "other_business_product_segment": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "door_and_windows": {
+            "label": "Door & Windows",
+            "order": 1,
+            "isActive": true
+          },
+          "module_kitchen": {
+            "label": "Module Kitchen",
+            "order": 2,
+            "isActive": true
+          },
+          "other": {
+            "label": "Other",
+            "order": 3,
+            "isActive": true
+          }
+        }
+      }
+    },
+    "payment_purposes": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "additional_payment": {
+            "label": "Additional Payment",
+            "isActive": true,
+            "order": 2
+          },
+          "onboarding_payment": {
+            "order": 1,
+            "isActive": true,
+            "label": "Onboarding Payment"
+          }
+        }
+      }
+    },
+    "payment_questions": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "account_number": {
+            "required": true,
+            "isActive": true,
+            "type": "text",
+            "order": 3,
+            "options": [],
+            "section": "Payment Account Details",
+            "label": "Account Number"
+          },
+          "bank_name": {
+            "type": "text",
+            "isActive": true,
+            "required": true,
+            "section": "Payment Account Details",
+            "label": "Bank Name",
+            "order": 4,
+            "options": []
+          },
+          "branch": {
+            "type": "text",
+            "isActive": true,
+            "required": true,
+            "section": "Payment Account Details",
+            "label": "Branch",
+            "order": 2,
+            "options": []
+          },
+          "city": {
+            "options": [],
+            "order": 5,
+            "label": "City",
+            "section": "Payment Account Details",
+            "required": true,
+            "type": "text",
+            "isActive": true
+          },
+          "ifsc_code": {
+            "required": true,
+            "type": "text",
+            "isActive": true,
+            "order": 6,
+            "options": [],
+            "section": "Payment Account Details",
+            "label": "IFSC Code"
+          },
+          "payment_to": {
+            "required": true,
+            "type": "text",
+            "isActive": true,
+            "order": 1,
+            "options": [],
+            "section": "Payment Account Details",
+            "label": "Payment To"
+          }
+        }
+      }
+    },
+    "payment_status": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "approved": {
+            "order": 2,
+            "isActive": true,
+            "label": "Approved"
+          },
+          "pending": {
+            "label": "Pending",
+            "isActive": true,
+            "order": 1
+          },
+          "rejected": {
+            "isActive": true,
+            "label": "Rejected",
+            "order": 3
+          }
+        }
+      }
+    },
+    "payment_subtypes": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "franchise_fee": {
+            "purposeId": "onboarding_payment",
+            "label": "Franchise Fee",
+            "order": 2,
+            "isActive": true
+          },
+          "security_deposit": {
+            "label": "Security Deposit",
+            "purposeId": "onboarding_payment",
+            "order": 1,
+            "isActive": true
+          },
+          "window_advance_payment": {
+            "purposeId": "additional_payment",
+            "label": "Window Advance Payment",
+            "isActive": true,
+            "order": 1
+          },
+          "window_final_payment": {
+            "order": 2,
+            "isActive": true,
+            "label": "Window Final Payment",
+            "purposeId": "additional_payment"
+          },
+          "zoho": {
+            "order": 3,
+            "isActive": true,
+            "purposeId": "onboarding_payment",
+            "label": "Zoho"
+          }
+        }
+      }
+    },
+    "recce_questions": {
+      "_fields": {
+        "seededRecceV2": true
+      },
+      "_subcollections": {
+        "items": {
+          "17QYzJvba6mwk4h7VAjZ": {
+            "type": "select",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalValue": null,
+            "label": "Do you need storage room?",
+            "section": "General Requirements",
+            "order": 47,
+            "required": true
+          },
+          "1dVfw69dCCO43Dw9nhlV": {
+            "order": 26,
+            "section": "Plan",
+            "label": "Location of Electrical DB",
+            "required": false,
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true
+          },
+          "6wOYYAPS3IMV96NOfQ8I": {
+            "required": false,
+            "section": "Photographs and Videos",
+            "order": 35,
+            "label": "Photographs of Ceiling",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "type": "text"
+          },
+          "72KSQ8qEzWwoEEaUUgZ5": {
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "section": "General Requirements",
+            "order": 45,
+            "label": "Do you want to propose/retain toilets?",
+            "required": true
+          },
+          "7iE0xI3iGcOrzA7Cqoug": {
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalValue": null,
+            "type": "select",
+            "required": true,
+            "label": "Do you need a Product Demo zone?",
+            "section": "General Requirements",
+            "order": 50
+          },
+          "7lfGTb8gQQMyjj0rKv7B": {
+            "required": false,
+            "label": "Video of Exterior and Neighbouring building",
+            "order": 33,
+            "section": "Photographs and Videos",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "type": "text"
+          },
+          "BDlMOftZZ590yCdOXh6e": {
+            "type": "text",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "section": "Plan",
+            "order": 11,
+            "label": "Floor proposed for Eternia Studio in the building",
+            "required": true
+          },
+          "EuQINV7mKLKOELZQIUyj": {
+            "order": 17,
+            "section": "Plan",
+            "label": "Ceiling height",
+            "required": false,
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true
+          },
+          "GCd3MwAVjwfM35QuhOGL": {
+            "required": false,
+            "order": 13,
+            "section": "Plan",
+            "label": "Site Internal Dimensions",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "type": "text"
+          },
+          "IC6hVfCgEwCI7mw9GKno": {
+            "type": "textarea",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "label": "Any vastu requirements?",
+            "section": "General Requirements",
+            "order": 52,
+            "required": false
+          },
+          "JGUk2TbSiOIqnaOeZ4pD": {
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "section": "General Requirements",
+            "order": 49,
+            "label": "Do you need to display Luxury Range?",
+            "required": true
+          },
+          "JwwyqoZ4Z6RoJ0LHcNXe": {
+            "label": "Any other brand association on the same floor?",
+            "section": "General Requirements",
+            "order": 54,
+            "required": false,
+            "type": "text",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null
+          },
+          "Kppl3v6YldwjPBRtgHX0": {
+            "required": true,
+            "label": "Do you need a complete sash academy zone?",
+            "order": 51,
+            "section": "General Requirements",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "type": "select"
+          },
+          "LE9ykGTDZ43LaQOX4d9H": {
+            "required": false,
+            "section": "Plan",
+            "order": 14,
+            "label": "Wall Details",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "type": "textarea"
+          },
+          "Mx9VO402uqvYqns3tXhE": {
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "order": 19,
+            "section": "Plan",
+            "label": "Bottom of Main Beam",
+            "required": false
+          },
+          "NRl6HWg2hPs1yn2DhnSF": {
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "order": 23,
+            "section": "Plan",
+            "label": "Marking of North Direction of site",
+            "required": false
+          },
+          "O7En1pIxcKxvGi7HRr46": {
+            "required": true,
+            "label": "Channel Partner's Name",
+            "section": "General Information",
+            "order": 3,
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "text"
+          },
+          "OIv3JREAsVHJPjacAZsx": {
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "type": "text",
+            "required": false,
+            "label": "Photographs from all angles",
+            "order": 34,
+            "section": "Photographs and Videos"
+          },
+          "OSXkOuqoIdDX2i8DxaXF": {
+            "order": 25,
+            "section": "Plan",
+            "label": "Air-condition if any",
+            "required": false,
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true
+          },
+          "PNmNfEw9I4gUblPW1mtE": {
+            "label": "Ventilation Shaft location and size (if any)",
+            "order": 16,
+            "section": "Plan",
+            "required": false,
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": []
+          },
+          "PwP0Tbl9N7sYW4Lc5K35": {
+            "required": false,
+            "label": "Entry and Exit marking",
+            "section": "Plan",
+            "order": 12,
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "text"
+          },
+          "TOHvP5p0lBpcBZyX68On": {
+            "type": "text",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "section": "Plan",
+            "order": 29,
+            "label": "Type of Existing glass used in facade (if any)",
+            "required": false
+          },
+          "TSYWuNcnciHzqFxJnwcc": {
+            "required": false,
+            "order": 18,
+            "section": "Plan",
+            "label": "Bottom of Slab",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "type": "text"
+          },
+          "VeE9vHXcGVX7lYhKc8UT": {
+            "type": "textarea",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "Address",
+            "order": 2,
+            "section": "General Information",
+            "required": true
+          },
+          "awGscnQFcD1smUauzKhN": {
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "type": "text",
+            "required": false,
+            "order": 31,
+            "section": "Photographs and Videos",
+            "label": "Front Elevation"
+          },
+          "b0KXfsBAdBGeZHxu5n4G": {
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "Contact Person for Project",
+            "order": 4,
+            "section": "General Information",
+            "required": false
+          },
+          "bplw5DqCm01aQXa9jmU5": {
+            "order": 40,
+            "section": "General Requirements",
+            "label": "Do you need a Director's cabin?",
+            "required": true,
+            "type": "select",
+            "conditionalValue": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalOn": null,
+            "isActive": true
+          },
+          "dHtmS6luJoT8TGzM8Gp4": {
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "Bottom of Beam",
+            "order": 20,
+            "section": "Plan",
+            "required": false
+          },
+          "eXOK9klEaWarjSzefO7b": {
+            "required": true,
+            "order": 46,
+            "section": "General Requirements",
+            "label": "Do you need Pantry?",
+            "conditionalValue": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalOn": null,
+            "isActive": true,
+            "type": "select"
+          },
+          "gADJxmiV7QMDdn3USTxO": {
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "number",
+            "required": true,
+            "label": "Total Floors in the building",
+            "section": "Plan",
+            "order": 10
+          },
+          "hj1dgdX0wktwcHBbsZxb": {
+            "type": "select",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "label": "Do you need Conference/training room?",
+            "order": 43,
+            "section": "General Requirements",
+            "required": true
+          },
+          "hkLMAYfcG7yvlknrImEv": {
+            "label": "Walk through video of facility",
+            "section": "Photographs and Videos",
+            "order": 32,
+            "required": false,
+            "type": "text",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null
+          },
+          "hkjvYHSkk0u4YgSyio43": {
+            "required": false,
+            "label": "Plumbing points location",
+            "order": 24,
+            "section": "Plan",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "type": "text"
+          },
+          "iPVyNrpFFhJaFCN1RKSU": {
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "text",
+            "required": false,
+            "label": "Total Electrical Load on site",
+            "section": "Plan",
+            "order": 27
+          },
+          "iW3ylJsRJF5NLE85QcT4": {
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "label": "Contact Person Mobile No.",
+            "order": 5,
+            "section": "General Information",
+            "required": false
+          },
+          "jQzx4RIunf3aNoVmxtEr": {
+            "type": "textarea",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "order": 53,
+            "section": "General Requirements",
+            "label": "Other Requirements - Please specify",
+            "required": false
+          },
+          "m4XtKziF0QqBssYSoisS": {
+            "label": "Existing Flooring details",
+            "section": "Plan",
+            "order": 22,
+            "required": false,
+            "type": "text",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null
+          },
+          "nzjF8ltwtNi6ZuCO2pY3": {
+            "label": "Project Name",
+            "order": 1,
+            "section": "General Information",
+            "required": true,
+            "type": "text",
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": []
+          },
+          "o0X7QthxuL14xuN6l0Zl": {
+            "isActive": true,
+            "conditionalOn": "Do you need Conference/training room?",
+            "options": [],
+            "conditionalValue": "Yes",
+            "type": "number",
+            "required": false,
+            "label": "How many seats? (Conference/training room)",
+            "section": "General Requirements",
+            "order": 44
+          },
+          "o2CNDqaMsBJPsUAJgF1p": {
+            "required": false,
+            "order": 55,
+            "section": "General Requirements",
+            "label": "Any other notes",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true,
+            "type": "textarea"
+          },
+          "qBksuQ1gNqe8aDYlEVOl": {
+            "required": false,
+            "label": "Entry / Exit",
+            "section": "Photographs and Videos",
+            "order": 30,
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [],
+            "conditionalValue": null,
+            "type": "text"
+          },
+          "qdIqY7mQwdkgTBXnxUsz": {
+            "conditionalOn": null,
+            "isActive": true,
+            "conditionalValue": null,
+            "options": [],
+            "type": "text",
+            "required": false,
+            "label": "Bottom of False ceiling (If any) Staircase lobby",
+            "order": 21,
+            "section": "Plan"
+          },
+          "sWA2XsAvSolO68V9hTaV": {
+            "order": 15,
+            "section": "Plan",
+            "label": "Column Locations and size",
+            "required": false,
+            "type": "text",
+            "conditionalValue": null,
+            "options": [],
+            "conditionalOn": null,
+            "isActive": true
+          },
+          "sth3pX4WMFnO3f14ztzW": {
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "type": "select",
+            "required": true,
+            "section": "General Requirements",
+            "order": 48,
+            "label": "Do you need a reception?"
+          },
+          "tSSTiYbeVvHTzkqKK2cO": {
+            "label": "Do you need Back office space?",
+            "section": "General Requirements",
+            "order": 41,
+            "required": true,
+            "type": "select",
+            "isActive": true,
+            "conditionalOn": null,
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "conditionalValue": null
+          },
+          "tnV8742025TBKhPTdEjd": {
+            "required": false,
+            "order": 42,
+            "section": "General Requirements",
+            "label": "How many seats? (Back office)",
+            "conditionalValue": "Yes",
+            "options": [],
+            "conditionalOn": "Do you need Back office space?",
+            "isActive": true,
+            "type": "number"
+          },
+          "x0jYphVzKcwUMT2qtcCA": {
+            "type": "text",
+            "options": [],
+            "conditionalValue": null,
+            "isActive": true,
+            "conditionalOn": null,
+            "section": "Plan",
+            "order": 28,
+            "label": "Connection Type",
+            "required": false
+          }
+        }
+      }
+    },
+    "roles": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "admin": {
+            "isActive": true,
+            "displayName": "Admin",
+            "name": "admin"
+          },
+          "agreement_signatory_1": {
+            "isActive": true,
+            "name": "agreement_signatory_1",
+            "displayName": "Agreement Signatory 1"
+          },
+          "agreement_upload": {
+            "name": "agreement_upload",
+            "displayName": "Agreement Upload",
+            "isActive": true
+          },
+          "anaplan_id": {
+            "isActive": true,
+            "name": "anaplan_id",
+            "displayName": "Anaplan ID"
+          },
+          "anaplan_training": {
+            "displayName": "Anaplan Training",
+            "name": "anaplan_training",
+            "isActive": true
+          },
+          "application_evaluation": {
+            "isActive": true,
+            "displayName": "Application Evaluation",
+            "name": "application_evaluation"
+          },
+          "approve_lead": {
+            "name": "approve_lead",
+            "displayName": "Approve Lead",
+            "isActive": true
+          },
+          "branding": {
+            "isActive": true,
+            "displayName": "Branding",
+            "name": "branding"
+          },
+          "channel_partner": {
+            "name": "channel_partner",
+            "displayName": "Channel Partner",
+            "isActive": true
+          },
+          "code_creation": {
+            "isActive": true,
+            "displayName": "Code Creation",
+            "name": "code_creation"
+          },
+          "dispatch_production_material": {
+            "displayName": "Dispatch Production Material",
+            "name": "dispatch_production_material",
+            "isActive": true
+          },
+          "fab_billing_approval": {
+            "isActive": true,
+            "name": "fab_billing_approval",
+            "displayName": "Fab Billing Approval"
+          },
+          "fab_output": {
+            "name": "fab_output",
+            "displayName": "Fab Output",
+            "isActive": true
+          },
+          "fabrication_training": {
+            "isActive": true,
+            "name": "fabrication_training",
+            "displayName": "Fabrication Training"
+          },
+          "google_listing": {
+            "isActive": true,
+            "name": "google_listing",
+            "displayName": "Google Listing"
+          },
+          "install_wm": {
+            "isActive": true,
+            "name": "install_wm",
+            "displayName": "Install WM"
+          },
+          "inventory_blocking": {
+            "name": "inventory_blocking",
+            "displayName": "Inventory Blocking",
+            "isActive": true
+          },
+          "inventory_confirmation": {
+            "name": "inventory_confirmation",
+            "displayName": "Inventory Confirmation",
+            "isActive": true
+          },
+          "lead_allocation": {
+            "isActive": true,
+            "displayName": "Lead Allocation",
+            "name": "lead_allocation"
+          },
+          "lead_creation": {
+            "displayName": "Lead Creation",
+            "asActive": true,
+            "name": "lead_creation"
+          },
+          "lead_verification": {
+            "isActive": true,
+            "name": "lead_verification",
+            "displayName": "Lead Verification"
+          },
+          "marketing_and_digital_account": {
+            "displayName": "Marketing and Digital Account",
+            "name": "marketing_and_digital_account",
+            "isActive": true
+          },
+          "marketing_material_dispatch": {
+            "isActive": true,
+            "name": "marketing_material_dispatch",
+            "displayName": "Marketing Material Dispatch"
+          },
+          "ms_section": {
+            "isActive": true,
+            "displayName": "MS Section",
+            "name": "ms_section"
+          },
+          "payment_confirmation": {
+            "name": "payment_confirmation",
+            "displayName": "Payment Confirmation",
+            "isActive": true
+          },
+          "pi_generation": {
+            "isActive": true,
+            "name": "pi_generation",
+            "displayName": "PI Generation"
+          },
+          "pi_wm_generation": {
+            "name": "pi_wm_generation",
+            "displayName": "PI WM Generation",
+            "isActive": true
+          },
+          "pincode_mapping": {
+            "displayName": "Pincode Mapping",
+            "name": "pincode_mapping",
+            "isActive": true
+          },
+          "production_documentation": {
+            "isActive": true,
+            "displayName": "Production Documentation",
+            "name": "production_documentation"
+          },
+          "review_lead": {
+            "name": "review_lead",
+            "displayName": "Review Lead",
+            "isActive": true
+          },
+          "sample_dispatch": {
+            "name": "sample_dispatch",
+            "displayName": "Sample Dispatch",
+            "isActive": true
+          },
+          "shortlist_lead": {
+            "name": "shortlist_lead",
+            "displayName": "Shortlist Lead",
+            "isActive": true
+          },
+          "showroom_design": {
+            "isActive": true,
+            "displayName": "Showroom Design",
+            "name": "showroom_design"
+          },
+          "showroom_launch": {
+            "isActive": true,
+            "displayName": "Showroom Launch",
+            "name": "showroom_launch"
+          },
+          "showroom_qc": {
+            "name": "showroom_qc",
+            "displayName": "Showroom QC",
+            "isActive": true
+          },
+          "survey_report": {
+            "name": "survey_report",
+            "displayName": "Survey Report",
+            "isActive": true
+          },
+          "website_listing": {
+            "displayName": "Website Listing",
+            "name": "website_listing",
+            "isActive": true
+          },
+          "window_qc": {
+            "name": "window_qc",
+            "displayName": "Window QC",
+            "isActive": true
+          },
+          "windows_qc_approval": {
+            "name": "windows_qc_approval",
+            "displayName": "Windows QC Approval",
+            "isActive": true
+          },
+          "wm_license": {
+            "isActive": true,
+            "name": "wm_license",
+            "displayName": "WM License"
+          },
+          "zoho_and_wm_license": {
+            "isActive": true,
+            "name": "zoho_and_wm_license",
+            "displayName": "Zoho and WM License"
+          },
+          "zoho_pi_upload": {
+            "displayName": "Zoho PI Upload",
+            "name": "zoho_pi_upload",
+            "isActive": true
+          }
+        }
+      }
+    },
+    "segment_of_operation": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "eternia_facade": {
+            "order": 3,
+            "label": "Eternia Facade",
+            "isActive": true
+          },
+          "eternia_projects": {
+            "isActive": true,
+            "label": "Eternia Projects",
+            "order": 1
+          },
+          "eternia_retail": {
+            "label": "Eternia Retail",
+            "isActive": true,
+            "order": 2
+          },
+          "totalis": {
+            "isActive": true,
+            "label": "Totalis",
+            "order": 4
+          }
+        }
+      }
+    },
+    "source_of_referral": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "agency": {
+            "label": "Agency",
+            "order": 1,
+            "isActive": true
+          },
+          "channel_team": {
+            "label": "Channel Team",
+            "order": 3,
+            "isActive": true
+          },
+          "sales_team": {
+            "label": "Sales Team",
+            "order": 2,
+            "isActive": true
+          }
+        }
+      }
+    },
+    "task_status": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "completed": {
+            "order": 3,
+            "isActive": true,
+            "label": "Completed"
+          },
+          "overdue": {
+            "label": "Overdue",
+            "isActive": true,
+            "order": 2
+          },
+          "pending": {
+            "isActive": true,
+            "label": "Pending",
+            "order": 1
+          }
+        }
+      }
+    },
+    "task_steps": {
+      "_fields": {
+        "seededV3": true,
+        "seededV5": true,
+        "seededV4": true,
+        "seededV2": true
+      },
+      "_subcollections": {
+        "items": {
+          "activate_zoho": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": [
+              "training_for_zoho",
+              "product_training"
+            ],
+            "assigneeRoleId": null,
+            "tat": 2,
+            "label": "Activate Zoho"
+          },
+          "add_yearly_target": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Add Yearly Target",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null
+          },
+          "agreement": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Agreement",
+            "tat": 3,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": []
+          },
+          "agreement_verification": {
+            "label": "Agreement Verification",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "anaplan_id": {
+            "label": "Anaplan ID",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "anaplan_training": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Anaplan Training",
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null
+          },
+          "application_evaluation": {
+            "isActive": true,
+            "moveToStageId": "shortlisted",
+            "nextStepIds": [
+              "approve_lead"
+            ],
+            "label": "Application Evaluation",
+            "assigneeRoleId": "application_evaluation",
+            "tat": 5,
+            "showDetails": [
+              "applications"
+            ],
+            "openForm": null
+          },
+          "approve_layout": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Approve Layout",
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null
+          },
+          "approve_lead": {
+            "tat": 3,
+            "assigneeRoleId": "approve_lead",
+            "label": "Approve Lead",
+            "showDetails": [
+              "leads"
+            ],
+            "openForm": null,
+            "nextStepIds": [
+              "create_payment_request"
+            ],
+            "isActive": true,
+            "moveToStageId": "approved"
+          },
+          "approve_recce_detail": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Approve Recce Detail",
+            "tat": 2,
+            "assigneeRoleId": null
+          },
+          "big_spring_license_partner": {
+            "label": "Big Spring License Allocation- Partner",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "big_spring_license_quotation": {
+            "label": "Big Spring License Allocation-Quotation",
+            "assigneeRoleId": null,
+            "tat": 2,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "big_spring_license_sales": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "tat": 2,
+            "label": "Big Spring License Allocation- Sales"
+          },
+          "big_spring_license_service": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Big Spring License Allocation- Service",
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null
+          },
+          "big_spring_login_partner": {
+            "label": "Big Spring Login - Partner",
+            "assigneeRoleId": null,
+            "tat": 1,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "big_spring_login_quotation": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 1,
+            "assigneeRoleId": null,
+            "label": "Big Spring Login - Quotation",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "big_spring_login_sales": {
+            "label": "Big Spring Login - Sales",
+            "tat": 1,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "big_spring_login_service": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "tat": 1,
+            "label": "Big Spring Login - Service",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "branding": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Branding",
+            "tat": 7,
+            "assigneeRoleId": null
+          },
+          "code_creation": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Code Creation",
+            "tat": 3,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "cpq_license": {
+            "label": "CPQ License",
+            "assigneeRoleId": null,
+            "tat": 2,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "cpq_license_pi_generation": {
+            "label": "CPQ License PI Generation",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "create_layout": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 5,
+            "assigneeRoleId": null,
+            "label": "Create Layout",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null
+          },
+          "create_payment_request": {
+            "showDetails": [],
+            "openForm": "payment_requests",
+            "tat": 2,
+            "assigneeRoleId": "lead_creation",
+            "label": "Create Payment Request",
+            "nextStepIds": [
+              "payment"
+            ],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "create_vpn": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Create VPN",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "create_window_advance_payment_request": {
+            "label": "Create Window Advance Payment Request",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "create_window_final_payment_request": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Create Window Final Payment Request",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": []
+          },
+          "dealer_billing_confirmation": {
+            "label": "Dealer Billing Confirmation",
+            "assigneeRoleId": null,
+            "tat": 2,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "digital_creatives_info": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Digital Creatives Info",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null
+          },
+          "digital_creatives_review": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Digital Creatives Review"
+          },
+          "dispatch_non_luxury": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Dispatch non-luxury windows to showroom",
+            "tat": 5,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "dispatch_production_material": {
+            "label": "Dispatch Production Material",
+            "tat": 5,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "dispatch_production_material_rework": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Dispatch Production Material - Rework",
+            "tat": 5,
+            "assigneeRoleId": null
+          },
+          "draft_agreement_approval": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Draft Agreement Approval",
+            "tat": 3,
+            "assigneeRoleId": "partner",
+            "nextStepId": [
+              "upload_agreement"
+            ],
+            "showDetails": [
+              "agreement_details"
+            ],
+            "openForm": null
+          },
+          "extrusion_order_created": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Extrusion order created",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "extrusion_order_placed": {
+            "isActive": true,
+            "moveToStageId": null,
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null,
+            "tat": 1,
+            "assigneeRoleId": null,
+            "label": "Extrusion order placed confirmation"
+          },
+          "extrusion_received": {
+            "isActive": true,
+            "moveToStageId": null,
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null,
+            "tat": 7,
+            "assigneeRoleId": null,
+            "label": "Extrusion Received"
+          },
+          "fabrication_non_luxury": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "tat": 14,
+            "label": "Fabrication of non-luxury windows",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "fabrication_training": {
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Fabrication Training",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "facility_audit_approval": {
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Facility Audit Approval",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "facility_details": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Facility Details",
+            "assigneeRoleId": null,
+            "tat": 3
+          },
+          "facility_details_approval": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Facility Details approval",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null
+          },
+          "facility_details_audit_rejected": {
+            "label": "Facility Details (audit rejected)",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "facility_details_rework": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Facility Details - rework",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "facility_evaluation": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Facility evaluation (Audit Visit)",
+            "assigneeRoleId": null,
+            "tat": 3,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "facility_norms_training": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "tat": 3,
+            "label": "Facility norms Training (Eternia standard)",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "fill_application_form": {
+            "isActive": true,
+            "moveToStageId": "application_evaluation",
+            "nextStepIds": [
+              "application_evaluation"
+            ],
+            "label": "Fill Application Form",
+            "tat": 7,
+            "assigneeRoleId": "partner",
+            "showDetails": [],
+            "openForm": "applications"
+          },
+          "fill_onboarding_details": {
+            "label": "Fill Onboarding Details",
+            "tat": 3,
+            "assigneeRoleId": "partner",
+            "showDetails": [],
+            "openForm": "onboarding_submissions",
+            "moveToStageId": null,
+            "isActive": true,
+            "nextStepIds": [
+              "upload_draft_agreement",
+              "code_creation"
+            ]
+          },
+          "fill_recce_form": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Fill Recce Form",
+            "tat": 3,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null
+          },
+          "final_showroom_pictures": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "tat": 2,
+            "label": "Final Showroom Pictures"
+          },
+          "follow_on_social_media": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 1,
+            "assigneeRoleId": null,
+            "label": "Follow on Social Media",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null
+          },
+          "gmb_and_website_listing": {
+            "assigneeRoleId": null,
+            "tat": 3,
+            "label": "GMB and Website Listing",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "google_listing": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Google Listing",
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null
+          },
+          "hardware_order_created": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Hardware order created",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null
+          },
+          "hardware_order_placed": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Hardware order placed confirmation",
+            "tat": 1,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null
+          },
+          "hardware_received": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 7,
+            "assigneeRoleId": null,
+            "label": "Hardware Received",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "install_cpq": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Install CPQ"
+          },
+          "inventory_blocking": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Inventory Blocking",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "lead_allocation": {
+            "tat": 1,
+            "assigneeRoleId": null,
+            "label": "Lead Allocation",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "marketing_and_digital_account": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Marketing and Digital Account",
+            "tat": 3,
+            "assigneeRoleId": null
+          },
+          "marketing_material_dispatch": {
+            "tat": 5,
+            "assigneeRoleId": null,
+            "label": "Marketing Material Dispatch",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "ms_work": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 5,
+            "assigneeRoleId": null,
+            "label": "MS Work"
+          },
+          "payment": {
+            "label": "Payment",
+            "assigneeRoleId": "partner",
+            "tat": 2,
+            "openForm": null,
+            "showDetails": [
+              "payment_requests"
+            ],
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepIds": [
+              "payment_confirmation"
+            ]
+          },
+          "payment_confirmation": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [
+              "payment_requests"
+            ],
+            "label": "Payment Confirmation",
+            "assigneeRoleId": "payment_confirmation",
+            "tat": 1
+          },
+          "pincode_mapping": {
+            "nextStepId": [
+              "lead_allocation"
+            ],
+            "openForm": null,
+            "showDetails": [],
+            "label": "Pincode Mapping",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "post_showroom_launch": {
+            "isActive": true,
+            "moveToStageId": null,
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null,
+            "tat": 7,
+            "assigneeRoleId": null,
+            "label": "Post Showroom Launch"
+          },
+          "pre_launch_creatives": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Pre Launch Creatives",
+            "tat": 5,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "product_training": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Product Training",
+            "isActive": true,
+            "moveToStageId": [
+              "window_installation_training"
+            ]
+          },
+          "production": {
+            "tat": 21,
+            "assigneeRoleId": null,
+            "label": "Production",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "production_documentation": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Production Documentation",
+            "tat": 3,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null
+          },
+          "production_documentation_rework": {
+            "label": "Production Documentation - Rework",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "punching_tool_order_created": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Punching Tool Order Created",
+            "assigneeRoleId": null,
+            "tat": 2,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "punching_tool_order_placed": {
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 1,
+            "assigneeRoleId": null,
+            "label": "Punching tool order placed confirmation",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "punching_tool_received": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "tat": 7,
+            "label": "Punching tool Received"
+          },
+          "raise_faulty_material_complaint": {
+            "label": "Raise Faulty Material Complaint",
+            "tat": 1,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "review_lead": {
+            "assigneeRoleId": "lead_creation",
+            "tat": 3,
+            "label": "Review Lead",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepIds": [
+              "fill_application_form"
+            ],
+            "isActive": true,
+            "moveToStageId": "review_requirement"
+          },
+          "revise_recce_form": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Revise Recce Form",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": []
+          },
+          "reward_for_facility": {
+            "label": "Reward for facility",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "sample_dispatch": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 5,
+            "assigneeRoleId": null,
+            "label": "Sample Dispatch",
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null
+          },
+          "set_showroom_launch_date": {
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Set Showroom Launch Date",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "shortlist_lead": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Shortlist Lead",
+            "tat": 2,
+            "assigneeRoleId": null
+          },
+          "shortlisting": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Shortlisting",
+            "tat": 3,
+            "assigneeRoleId": "admin",
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null
+          },
+          "showroom_design": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "label": "Showroom Design",
+            "tat": 7,
+            "assigneeRoleId": null
+          },
+          "showroom_interior_completion": {
+            "tat": 30,
+            "assigneeRoleId": null,
+            "label": "Showroom Interior Completion",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "showroom_launch": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 1,
+            "assigneeRoleId": null,
+            "label": "Showroom Launch",
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null
+          },
+          "showroom_launch_kit": {
+            "label": "Showroom Launch Kit",
+            "tat": 5,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": [],
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "showroom_launch_preparation": {
+            "isActive": true,
+            "moveToStageId": null,
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Showroom Launch Preparation"
+          },
+          "showroom_quality_check": {
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Showroom Quality Check",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "sign_digital_agreement": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Sign Digital Agreement"
+          },
+          "snag_list": {
+            "isActive": true,
+            "moveToStageId": null,
+            "tat": 2,
+            "assigneeRoleId": null,
+            "label": "Snag List",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null
+          },
+          "survey_report": {
+            "isActive": true,
+            "moveToStageId": null,
+            "assigneeRoleId": null,
+            "tat": 5,
+            "label": "Survey Report",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null
+          },
+          "survey_report_approval": {
+            "isActive": true,
+            "moveToStageId": null,
+            "label": "Survey Report Approval",
+            "tat": 2,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "openForm": null,
+            "showDetails": []
+          },
+          "training_for_cpq": {
+            "isActive": true,
+            "moveToStageId": null,
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Training for CPQ"
+          },
+          "training_for_zoho": {
+            "openForm": null,
+            "showDetails": [],
+            "nextStepId": [
+              "pincode_mapping",
+              "follow_on_social_media"
+            ],
+            "tat": 3,
+            "assigneeRoleId": null,
+            "label": "Training for Zoho",
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "upload_agreement": {
+            "assigneeRoleId": null,
+            "tat": 2,
+            "label": "Upload Agreement",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "upload_draft_agreement": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": [
+              "draft_agreement_approval"
+            ],
+            "openForm": null,
+            "showDetails": [
+              "onboarding_submissions"
+            ],
+            "label": "Upload Draft Agreement",
+            "assigneeRoleId": "admin",
+            "tat": 2
+          },
+          "upload_erp_data": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Upload ERP Data",
+            "assigneeRoleId": null,
+            "tat": 3,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "window_installation": {
+            "isActive": true,
+            "moveToStageId": null,
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Window Installation",
+            "assigneeRoleId": null,
+            "tat": 7
+          },
+          "window_installation_rectification": {
+            "assigneeRoleId": null,
+            "tat": 5,
+            "label": "Window Installation Rectification",
+            "showDetails": [],
+            "openForm": null,
+            "nextStepId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "window_installation_rework": {
+            "nextStepId": null,
+            "showDetails": [],
+            "openForm": null,
+            "label": "Window Installation - Rework",
+            "tat": 5,
+            "assigneeRoleId": null,
+            "isActive": true,
+            "moveToStageId": null
+          },
+          "window_installation_training": {
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "isActive": true,
+            "openForm": null,
+            "showDetails": [],
+            "label": "Window Installation Training",
+            "tat": 3
+          },
+          "window_pi_approval": {
+            "openForm": null,
+            "showDetails": [],
+            "label": "Window PI Approval",
+            "tat": 2,
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "isActive": true
+          },
+          "window_pi_generation": {
+            "isActive": true,
+            "moveToStageId": null,
+            "assigneeRoleId": null,
+            "nextStepId": null,
+            "label": "Window PI Generation",
+            "tat": 3,
+            "showDetails": [],
+            "openForm": null
+          },
+          "window_production": {
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "isActive": true,
+            "openForm": null,
+            "showDetails": [],
+            "label": "Window Production",
+            "tat": 21
+          },
+          "window_production_rework": {
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "isActive": true,
+            "openForm": null,
+            "showDetails": [],
+            "label": "Window Production - Rework",
+            "tat": 14
+          },
+          "window_quality_check": {
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "isActive": true,
+            "openForm": null,
+            "showDetails": [],
+            "label": "Window Quality Check",
+            "tat": 3
+          },
+          "window_quality_check_approval": {
+            "nextStepId": null,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "isActive": true,
+            "openForm": null,
+            "showDetails": [],
+            "label": "Window Quality Check Approval",
+            "tat": 2
+          },
+          "zoho_license": {
+            "showDetails": [],
+            "openForm": null,
+            "label": "Zoho License",
+            "tat": 2,
+            "nextStepId": [
+              "activate_zoho"
+            ],
+            "moveToStageId": null,
+            "assigneeRoleId": null,
+            "isActive": true
+          },
+          "zoho_pi_upload": {
+            "isActive": true,
+            "assigneeRoleId": null,
+            "moveToStageId": null,
+            "label": "Zoho PI Upload",
+            "tat": 2,
+            "openForm": null,
+            "nextStepIds": [
+              "zoho_license"
+            ],
+            "showDetails": []
+          }
+        }
+      }
+    },
+    "window_industry_experience": {
+      "_fields": {},
+      "_subcollections": {
+        "items": {
+          "data_not_available": {
+            "order": 3,
+            "label": "Data not available",
+            "isActive": true
+          },
+          "no": {
+            "order": 2,
+            "label": "No",
+            "isActive": true
+          },
+          "yes": {
+            "label": "Yes",
+            "isActive": true,
+            "order": 1
+          }
+        }
+      }
+    }
+  },
+  "onboarding_submissions": {
+    "TwBQUKSUbBLRlN6eHN89": {
+      "submittedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "createdAt": "2026-04-06T11:40:41.861Z",
+      "submittedAt": "2026-04-06T11:40:41.861Z",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "status": "submitted",
+      "responses": {
+        "2KuZqmoIssuUGERbRmLO": "t",
+        "ASR5XJY1TZvFNLk2yK0W": "",
+        "5ohZv7HSnFXjwDVo6K4s": "",
+        "cEzIAc39ihDfM9ZddfiD": "u",
+        "kXgD1lHqoCD7QnstwsM7": "yy",
+        "A6iJs2Ikpy8enpxsrQz9": "y",
+        "MKSw34rbnxA4i2wl8cgT": "tt",
+        "cTye3SE1BDzoqA8NajNG": "iy",
+        "CoNwQVTDOTKdlVHKxnVs": [],
+        "0RQlhof4PJjnnnrvyiyK": null,
+        "bdXq7W4nnPyJyZtyIKtq": "y",
+        "YdX5BadADGTPS0nbw2rC": "",
+        "ht091SzeZianOW0BdRGu": "",
+        "76eX3hLvUmDlTephXIYz": "",
+        "merVZu593OnHpxVHWr6O": "yy",
+        "fct5WvoNgmAaeOl4G996": "i",
+        "UA532l5VRCrdaMAhKGoq": "",
+        "2LCEcRrHVtwvxwAJCNIK": "ttt",
+        "c6svFDP6aPqffyobCSL2": "",
+        "qs1OOMu5iKXAAp6hpxup": "i",
+        "2b908Fp0YvnHHI15xdfT": false,
+        "r4kN9pwYyDLftYsZinRB": "u",
+        "ndddMXbz4cOYPX1Sb5mC": "",
+        "BlBBH5nMGezQUViV6A58": [],
+        "BhLv2mmTT6hELmgndxcG": "test"
+      },
+      "updatedAt": "2026-04-06T11:40:41.861Z",
+      "formType": "onboarding"
+    }
+  },
+  "payment_requests": {
+    "Ju3KKNbRfkionjyL24Ol": {
+      "rejectedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "shipTo": "test",
+      "remarks": "TEST 2",
+      "submissionHistory": [
+        {
+          "submittedAt": "2026-04-06T10:12:40.010Z",
+          "purposeLabel": "Onboarding Payment",
+          "remarks": "TEST 2",
+          "submittedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+          "paymentEntries": [
+            {
+              "subtype": "Security Deposit",
+              "utrNumber": "11",
+              "amount": 5008,
+              "screenshotPath": null
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-04-03T08:44:31.636Z",
+      "rejectionHistory": [
+        {
+          "remarks": "test rejection",
+          "rejectedAt": "2026-04-06T09:52:17.839Z",
+          "rejectedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3"
+        }
+      ],
+      "purposeLabel": "Onboarding Payment",
+      "approvedAt": "2026-04-06T10:14:28.153Z",
+      "rejectionRemarks": "test rejection",
+      "accountDetails": {
+        "Account Number": "035103000000125",
+        "IFSC Code": "IBKL0000035",
+        "City": "RENUKOOT (U.P.)",
+        "Branch": "BIRLA MARKET",
+        "Payment To": "Hindalco Industries Limited",
+        "Bank Name": "IDBI BANK LIMITED"
+      },
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "billTo": "test",
+      "status": "approved",
+      "submittedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "updatedAt": "2026-04-06T10:13:36.719Z",
+      "paymentEntries": [
+        {
+          "subtype": "Security Deposit",
+          "utrNumber": "11",
+          "amount": 5008,
+          "screenshotPath": null
+        }
+      ],
+      "purposeId": "onboarding_payment",
+      "gstNumber": "WWW",
+      "approvedBy": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "rejectedAt": "2026-04-06T09:52:19.097Z",
+      "leadName": "lead test"
+    },
+    "NU0CgQF5hPdTLiWXcveN": {
+      "submissionHistory": [
+        {
+          "paymentEntries": [
+            {
+              "amount": 4000,
+              "screenshotPath": null,
+              "subtype": "Zoho",
+              "utrNumber": ""
+            }
+          ],
+          "purposeLabel": "Onboarding Payment",
+          "submittedAt": "2026-04-16T06:07:09.553Z",
+          "submittedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+          "remarks": ""
+        }
+      ],
+      "createdAt": "2026-04-16T06:07:11.202Z",
+      "purposeLabel": "Onboarding Payment",
+      "shipTo": "",
+      "remarks": "",
+      "gstNumber": "",
+      "updatedAt": "2026-04-16T06:07:11.202Z",
+      "paymentEntries": [
+        {
+          "utrNumber": "",
+          "subtype": "Zoho",
+          "screenshotPath": null,
+          "amount": 4000
+        }
+      ],
+      "purposeId": "onboarding_payment",
+      "leadName": "sindu test",
+      "billTo": "",
+      "accountDetails": {
+        "Account Number": "035103000000125",
+        "Bank Name": "IDBI BANK LIMITED",
+        "Payment To": "Hindalco Industries Limited",
+        "City": "RENUKOOT (U.P.)",
+        "Branch": "BIRLA MARKET",
+        "IFSC Code": "IBKL0000035"
+      },
+      "leadId": "BzhiguzB3Reeun8ZmRxb",
+      "submittedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "status": "submitted"
+    }
+  },
+  "tasks": {
+    "290Z9oXqBh2P9rds9Orz": {
+      "stepId": "create_payment_request",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-06T09:52:19.097Z",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "tat": 2,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "assigneeName": "Sindu jb",
+      "rejectionRemarks": "test rejection",
+      "dueDate": "2026-04-08T09:52:17.839Z",
+      "paymentType": "",
+      "description": "Re-created after payment rejection: test rejection",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "stepLabel": "Create Payment Request",
+      "completedAt": "2026-04-06T10:12:41.570Z",
+      "statusId": "completed"
+    },
+    "3MQ6NxFd7IRLxmTX4An9": {
+      "completedAt": "2026-04-02T07:13:26.861Z",
+      "stepLabel": "Fill Application Form",
+      "completedByUid": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2",
+      "statusId": "completed",
+      "dueDate": "2026-04-04T11:15:35.265Z",
+      "description": "Auto-created after Review Lead completion",
+      "paymentType": "",
+      "outcome": "completed",
+      "assigneeName": "test",
+      "leadName": "sindu test",
+      "statusLabel": "Completed",
+      "dueDateHistory": [],
+      "stepId": "fill_application_form",
+      "createdAt": "2026-04-01T11:15:35.174Z",
+      "tat": 3,
+      "leadId": "BzhiguzB3Reeun8ZmRxb",
+      "dealerEmail": "sindujb@gmail.com",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "assigneeUid": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2"
+    },
+    "EUSULjxvPpJQznZhYNmq": {
+      "statusId": "completed",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "completedAt": "2026-04-03T06:17:34.522Z",
+      "stepLabel": "Review Lead",
+      "paymentType": "",
+      "outcome": "approved",
+      "description": "Auto-created on lead registration",
+      "dueDate": "2026-04-06T05:08:04.629Z",
+      "assigneeName": "Sindu jb",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "system",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 3,
+      "createdAt": "2026-04-03T05:08:05.021Z",
+      "stepId": "review_lead",
+      "dueDateHistory": [],
+      "leadName": "lead test",
+      "statusLabel": "Completed"
+    },
+    "HFT2T8ajjO4Xeq0iKD44": {
+      "stepLabel": "Draft Agreement Approval",
+      "completedAt": "2026-04-07T11:57:24.907Z",
+      "outcomeNote": "again rejected",
+      "completedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "statusId": "completed",
+      "dueDate": "2026-04-10T07:33:17.335Z",
+      "description": "Auto-created after completing Upload Draft Agreement",
+      "outcome": "rejected",
+      "paymentType": "",
+      "assigneeName": "test",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "createdAt": "2026-04-07T07:33:17.657Z",
+      "stepId": "draft_agreement_approval",
+      "dueDateHistory": [],
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 3,
+      "assigneeUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3"
+    },
+    "KAOwmwCKAqN30YvXu2Dy": {
+      "statusId": "completed",
+      "completedByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "stepLabel": "Application Evaluation",
+      "completedAt": "2026-04-02T12:25:33.415Z",
+      "paymentType": "",
+      "description": "Auto-created after application submission",
+      "dueDate": "2026-04-04T07:13:25.646Z",
+      "assigneeName": "application evaluator test",
+      "createdByUid": "system",
+      "dealerEmail": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2",
+      "assigneeUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "tat": 2,
+      "leadId": "BzhiguzB3Reeun8ZmRxb",
+      "stepId": "application_evaluation",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-02T07:13:26.861Z",
+      "leadName": "sindu test",
+      "statusLabel": "Completed"
+    },
+    "KcphLIdCmKd44yfzo76D": {
+      "assigneeName": "Sindu jb",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 1,
+      "createdAt": "2026-04-06T10:13:38.422Z",
+      "dueDateHistory": [],
+      "stepId": "payment_confirmation",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "statusId": "completed",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "stepLabel": "Payment Confirmation",
+      "completedAt": "2026-04-06T10:14:28.153Z",
+      "outcome": "approved",
+      "paymentType": "",
+      "description": "Auto-created after completing Payment",
+      "dueDate": "2026-04-07T10:13:37.250Z"
+    },
+    "NXn27CJ0YKygL7C1bBBX": {
+      "stepLabel": "Upload Draft Agreement",
+      "completedAt": "2026-04-07T07:33:17.657Z",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "statusId": "completed",
+      "dueDate": "2026-04-08T11:40:40.960Z",
+      "description": "Auto-created after completing Fill Onboarding Details",
+      "paymentType": "",
+      "assigneeName": "Sindu jb",
+      "leadName": "lead test",
+      "statusLabel": "Completed",
+      "dueDateHistory": [],
+      "stepId": "upload_draft_agreement",
+      "createdAt": "2026-04-06T11:40:42.255Z",
+      "tat": 2,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "createdByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "dealerEmail": "test@test.com",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3"
+    },
+    "OwvlnbBnXZW8Sd1wKSxv": {
+      "completedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "stepLabel": "Fill Application Form",
+      "completedAt": "2026-04-03T06:19:34.747Z",
+      "statusId": "completed",
+      "dueDate": "2026-04-10T06:17:34.135Z",
+      "paymentType": "",
+      "outcome": "completed",
+      "description": "Auto-created after Review Lead completion",
+      "assigneeName": "test",
+      "createdAt": "2026-04-03T06:17:34.522Z",
+      "dueDateHistory": [],
+      "stepId": "fill_application_form",
+      "leadName": "lead test",
+      "statusLabel": "Completed",
+      "assigneeUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 7
+    },
+    "PebbecxD9z9d7RBfYVWg": {
+      "stepId": "upload_draft_agreement",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-07T11:57:24.907Z",
+      "leadName": "lead test",
+      "statusLabel": "Pending",
+      "createdByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "dealerEmail": "test@test.com",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "tat": 2,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "assigneeName": "Sindu jb",
+      "rejectionRemarks": "again rejected",
+      "dueDate": "2026-04-09T11:57:23.873Z",
+      "paymentType": "",
+      "description": "Re-upload required. Remarks: again rejected",
+      "stepLabel": "Upload Draft Agreement",
+      "statusId": "pending"
+    },
+    "QZ7bv6qLwPuFxgcusGvQ": {
+      "assigneeName": "Sindu jb",
+      "tat": 1,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "createdByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "dealerEmail": "test@test.com",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "leadName": "lead test",
+      "statusLabel": "Completed",
+      "stepId": "payment_confirmation",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-06T08:30:01.566Z",
+      "statusId": "completed",
+      "stepLabel": "Payment Confirmation",
+      "completedAt": "2026-04-06T09:52:19.097Z",
+      "outcomeNote": "test rejection",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "description": "Auto-created after completing Payment",
+      "paymentType": "",
+      "outcome": "rejected",
+      "dueDate": "2026-04-07T08:30:00.535Z"
+    },
+    "RmeLWvjZk9A1b82FkgmY": {
+      "assigneeName": "application evaluator test",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "createdAt": "2026-04-03T06:31:44.066Z",
+      "dueDateHistory": [],
+      "stepId": "approve_lead",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 3,
+      "assigneeUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "stepLabel": "Approve Lead",
+      "completedAt": "2026-04-03T06:35:18.951Z",
+      "completedByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "statusId": "completed",
+      "dueDate": "2026-04-06T06:31:43.787Z",
+      "description": "Auto-created after completing Application Evaluation",
+      "paymentType": ""
+    },
+    "SiE1LZHcNBD44mkGzk9e": {
+      "description": "Auto-created after completing Approve Lead",
+      "paymentType": "",
+      "dueDate": "2026-04-05T06:35:18.676Z",
+      "statusId": "completed",
+      "stepLabel": "Create Payment Request",
+      "completedAt": "2026-04-03T08:44:31.974Z",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "tat": 2,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "createdByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "dealerEmail": "test@test.com",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "stepId": "create_payment_request",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-03T06:35:18.951Z",
+      "assigneeName": "Sindu jb"
+    },
+    "ZxCr2XwzPDQplOYWoipL": {
+      "createdAt": "2026-04-03T08:44:31.974Z",
+      "dueDateHistory": [],
+      "stepId": "payment",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "assigneeUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "dealerEmail": "test@test.com",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 2,
+      "assigneeName": "test",
+      "dueDate": "2026-04-05T08:44:31.513Z",
+      "paymentType": "",
+      "description": "Auto-created after completing Create Payment Request",
+      "completedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "stepLabel": "Payment",
+      "completedAt": "2026-04-06T08:30:01.566Z",
+      "statusId": "completed"
+    },
+    "fwfjezwF6bzXLXczxTZv": {
+      "assigneeName": "test",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "dealerEmail": "test@test.com",
+      "assigneeUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "tat": 3,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "stepId": "fill_onboarding_details",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-06T10:14:28.153Z",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "statusId": "completed",
+      "completedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "stepLabel": "Fill Onboarding Details",
+      "completedAt": "2026-04-06T11:40:42.255Z",
+      "paymentType": "",
+      "description": "Auto-created after payment approval",
+      "dueDate": "2026-04-09T10:14:26.779Z"
+    },
+    "gBuDvF0gUuJH66umHkkR": {
+      "dueDate": "2026-04-05T12:25:32.999Z",
+      "description": "Auto-created after completing Application Evaluation",
+      "paymentType": "",
+      "stepLabel": "Approve Lead",
+      "completedAt": "2026-04-06T07:04:55.346Z",
+      "completedByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "statusId": "completed",
+      "statusLabel": "Completed",
+      "leadName": "sindu test",
+      "createdAt": "2026-04-02T12:25:33.415Z",
+      "dueDateHistory": [],
+      "stepId": "approve_lead",
+      "leadId": "BzhiguzB3Reeun8ZmRxb",
+      "tat": 3,
+      "assigneeUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "dealerEmail": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2",
+      "createdByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "assigneeName": "application evaluator test"
+    },
+    "gUGaMFiFKAqCJOkFcuQu": {
+      "leadName": "test 2",
+      "statusLabel": "Completed",
+      "stepId": "review_lead",
+      "dueDateHistory": [
+        {
+          "newDate": "2026-04-03T18:30:00Z",
+          "reason": "test",
+          "changedAt": "2026-04-01T09:59:09.998Z",
+          "previousDate": "2026-04-02T09:58:37.746Z",
+          "changedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3"
+        }
+      ],
+      "createdAt": "2026-04-01T09:58:37.920Z",
+      "tat": 1,
+      "leadId": "Dqr99jIghwwxtLobC5yE",
+      "createdByUid": "system",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "assigneeName": "Sindu jb",
+      "dueDate": "2026-04-03T18:30:00Z",
+      "description": "Auto-created on lead registration",
+      "paymentType": "",
+      "outcome": "dropped",
+      "completedAt": "2026-04-01T11:16:28.221Z",
+      "outcomeNote": "Lead dropped",
+      "stepLabel": "Review Lead",
+      "completedByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "statusId": "completed"
+    },
+    "gpjTujPWAWt98hFicQJQ": {
+      "paymentType": "",
+      "description": "Auto-created after completing Create Payment Request",
+      "dueDate": "2026-04-08T10:12:40.401Z",
+      "statusId": "completed",
+      "completedByUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "stepLabel": "Payment",
+      "completedAt": "2026-04-06T10:13:38.422Z",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3",
+      "assigneeUid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "tat": 2,
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "dueDateHistory": [],
+      "stepId": "payment",
+      "createdAt": "2026-04-06T10:12:41.570Z",
+      "leadName": "lead test",
+      "statusLabel": "Completed",
+      "assigneeName": "test"
+    },
+    "zK2tMWKdaqLPidzxiv4V": {
+      "stepLabel": "Create Payment Request",
+      "statusId": "pending",
+      "dueDate": "2026-04-08T07:04:54.431Z",
+      "description": "Auto-created after completing Approve Lead",
+      "paymentType": "",
+      "assigneeName": "Sindu jb",
+      "statusLabel": "Pending",
+      "leadName": "sindu test",
+      "stepId": "create_payment_request",
+      "dueDateHistory": [],
+      "createdAt": "2026-04-06T07:04:55.346Z",
+      "tat": 2,
+      "leadId": "BzhiguzB3Reeun8ZmRxb",
+      "createdByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "dealerEmail": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2",
+      "assigneeUid": "QWNBgzwHEoVLn9RpA4D2ihch4bE3"
+    },
+    "zeL1Hs1SjvusNMKWEvEP": {
+      "paymentType": "",
+      "description": "Auto-created after application submission",
+      "dueDate": "2026-04-08T06:19:34.405Z",
+      "statusId": "completed",
+      "completedByUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "stepLabel": "Application Evaluation",
+      "completedAt": "2026-04-03T06:31:44.066Z",
+      "assigneeUid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "dealerEmail": "test@test.com",
+      "createdByUid": "system",
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "tat": 5,
+      "createdAt": "2026-04-03T06:19:34.747Z",
+      "dueDateHistory": [],
+      "stepId": "application_evaluation",
+      "statusLabel": "Completed",
+      "leadName": "lead test",
+      "assigneeName": "application evaluator test"
+    }
+  },
+  "users": {
+    "94EoL6JJgIUwPtQVT9erACpKGsl1": {
+      "lastName": "test",
+      "createdAt": "2026-04-02T07:09:01.282Z",
+      "email": "app@adityabirla.com",
+      "roleIds": [
+        "application_evaluation",
+        "approve_lead"
+      ],
+      "uid": "94EoL6JJgIUwPtQVT9erACpKGsl1",
+      "firstName": "application evaluator",
+      "lastLoginAt": "2026-04-07T06:23:19.562Z",
+      "userType": "employee"
+    },
+    "AduytXfLp3TxcuCRVppxTdxJrSv1": {
+      "firstName": "ankit.kumar-c",
+      "lastLoginAt": "2026-05-19T05:08:47.900Z",
+      "userType": "partner",
+      "uid": "AduytXfLp3TxcuCRVppxTdxJrSv1",
+      "roleIds": [],
+      "lastName": "",
+      "createdAt": "2026-05-19T05:08:47.900Z",
+      "email": "ankit.kumar-c@gmail.com"
+    },
+    "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2": {
+      "firmName": "sindu test",
+      "stage": "application_evaluation",
+      "email": "sindujb@gmail.com",
+      "createdAt": "2026-03-31T12:28:44.634Z",
+      "uid": "KUyeNHVw9Dd0HHGt4u0SnA8Nv9i2",
+      "userType": "partner",
+      "firstName": "test",
+      "lastLoginAt": "2026-05-19T05:35:06.117Z",
+      "leadId": "BzhiguzB3Reeun8ZmRxb",
+      "lastName": "",
+      "roleIds": []
+    },
+    "L2a0e4JjJNYbiwCdFmm0hCFC2pf2": {
+      "uid": "L2a0e4JjJNYbiwCdFmm0hCFC2pf2",
+      "lastLoginAt": "2026-05-19T05:07:29.404Z",
+      "firstName": "ankit.kumar-c",
+      "userType": "employee",
+      "email": "ankit.kumar-c@adityabirla.com",
+      "lastName": "",
+      "createdAt": "2026-05-19T05:07:29.404Z",
+      "roleIds": []
+    },
+    "QWNBgzwHEoVLn9RpA4D2ihch4bE3": {
+      "roleIds": [
+        "admin",
+        "lead_creation"
+      ],
+      "createdAt": "2026-03-30T12:14:36.237Z",
+      "lastName": "jb",
+      "email": "sindu.j-c@adityabirla.com",
+      "userType": "employee",
+      "firstName": "Sindu",
+      "lastLoginAt": "2026-05-22T08:41:39.895Z"
+    },
+    "sUYHLm5K5uMwLgyRHe8bHX3zwgG3": {
+      "roleIds": [],
+      "createdAt": "2026-05-22T06:25:31.207Z",
+      "lastName": "",
+      "email": "test@test2.com",
+      "userType": "partner",
+      "firstName": "test",
+      "lastLoginAt": "2026-05-22T06:25:31.207Z",
+      "uid": "sUYHLm5K5uMwLgyRHe8bHX3zwgG3"
+    },
+    "vXb72GAC6VXqNcDuxlbn1zc1Gwm1": {
+      "firmName": "lead test",
+      "stage": "approved",
+      "email": "test@test.com",
+      "createdAt": "2026-04-03T05:08:05.021Z",
+      "userType": "partner",
+      "firstName": "test",
+      "lastLoginAt": "2026-04-16T06:08:18.175Z",
+      "uid": "vXb72GAC6VXqNcDuxlbn1zc1Gwm1",
+      "roleIds": [],
+      "leadId": "2JR8Xfqd4FYWvPNgutKk",
+      "lastName": ""
+    }
+  }
+}
